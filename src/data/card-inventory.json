@@ -1,0 +1,154 @@
+[
+  {
+    "page": "/",
+    "title": "First Us Together",
+    "date": "Feb 23, 2026",
+    "description": "My first time in Bengaluru, and there we were, arm in arm at Lalbagh. I had a whole new city to see, and I kept looking at you.",
+    "file": "pages/home/cards/01-heart-in-flight.jsx",
+    "story": "heart-in-flight"
+  },
+  {
+    "page": "/",
+    "title": "Laughs at Punjab Dhaba",
+    "date": "Apr 13, 2026",
+    "description": "Lisa, I’m still not sure what we’d order again at Punjab Dhaba in Bengaluru. But I’d happily sit across from you and laugh through that whole meal again.",
+    "file": "pages/home/cards/02-love-breakfast.jsx",
+    "story": "love-breakfast"
+  },
+  {
+    "page": "/",
+    "title": "23 Gifts for My 23rd",
+    "date": "Feb 23, 2026",
+    "description": "Lisa, you picked out 23 gifts for my 23rd birthday. I love every single one, and I’m keeping them all. Each one reminds me how well you know me.",
+    "file": "pages/home/cards/03-yunnan-temple-blessing-card.jsx",
+    "story": "yunnan-temple-blessing-card"
+  },
+  {
+    "page": "/",
+    "title": "23 Gifts for My 23rd",
+    "date": "Feb 23, 2026",
+    "description": "Lisa, you picked out 23 gifts for my 23rd birthday. I love every single one, and I’m keeping them all. Each one reminds me how well you know me.",
+    "file": "pages/home/cards/04-yunnan-temple-blessing-card.jsx",
+    "story": "yunnan-temple-blessing-card"
+  },
+  {
+    "page": "/",
+    "title": "You Outshone the Sunflower",
+    "date": "Feb 23, 2026",
+    "description": "Lisa, this is one of my favorite photos I’ve ever taken on my phone. That sunflower was beautiful, but then you smiled and it didn’t stand a chance.",
+    "file": "pages/home/cards/05-shichahai-sunset.jsx",
+    "story": "sunset"
+  },
+  {
+    "page": "/",
+    "title": "You Outshone the Sunflower",
+    "date": "Feb 23, 2026",
+    "description": "Lisa, this is one of my favorite photos I’ve ever taken on my phone. That sunflower was beautiful, but then you smiled and it didn’t stand a chance.",
+    "file": "pages/home/cards/06-shichahai-sunset.jsx",
+    "story": "sunset"
+  },
+  {
+    "page": "/",
+    "title": "Our First Filter Coffee",
+    "date": "Jan 7, 2026",
+    "description": "Lisa, on your first visit to see me in Hyderabad, we sipped our first filter coffee together. I remember thinking, “I could start every day like this.”",
+    "file": "pages/home/cards/07-twin-matcha-cones.jsx",
+    "story": "first-filter-coffee"
+  },
+  {
+    "page": "/",
+    "title": "Our First Filter Coffee",
+    "date": "Jan 7, 2026",
+    "description": "Lisa, on your first visit to see me in Hyderabad, we sipped our first filter coffee together. I remember thinking, “I could start every day like this.”",
+    "file": "pages/home/cards/08-twin-matcha-cones.jsx",
+    "story": "first-filter-coffee"
+  },
+  {
+    "page": "/",
+    "title": "Hyderabad With You",
+    "date": "Jan 8, 2026",
+    "description": "Lisa, you came all the way from Bengaluru to see me. I wanted to show you all of Hyderabad, but watching you fall in love with that elephant at the zoo was my favorite part.",
+    "file": "pages/home/cards/09-su-su.jsx",
+    "story": "susu"
+  },
+  {
+    "page": "/",
+    "title": "You’re Family, Lisa",
+    "date": "Feb 23, 2026",
+    "description": "You decorated everything yourself and ordered the most amazing jar cakes for my 23rd. Lisa, you made me feel loved the way my parents always have. You’re my family, too.",
+    "file": "pages/home/cards/10-capybara-d.jsx",
+    "story": "birthday-surprise"
+  },
+  {
+    "page": "/",
+    "title": "You’re Family, Lisa",
+    "date": "Feb 23, 2026",
+    "description": "You decorated everything yourself and ordered the most amazing jar cakes for my 23rd. Lisa, you made me feel loved the way my parents always have. You’re my family, too.",
+    "file": "pages/home/cards/11-capybara-d.jsx",
+    "story": "birthday-surprise"
+  },
+  {
+    "page": "/",
+    "title": "Us at 3:07 PM",
+    "date": "Sep 22, 2026",
+    "description": "The screen said “Please center your face.” Somehow we squeezed both of us in. Only you and I could turn a metro security camera into our own little photo booth.",
+    "file": "pages/home/cards/12-capybara-d.jsx",
+    "story": "metro-snapshot"
+  },
+  {
+    "page": "/",
+    "title": "Us at 3:07 PM",
+    "date": "Sep 22, 2026",
+    "description": "The screen said “Please center your face.” Somehow we squeezed both of us in. Only you and I could turn a metro security camera into our own little photo booth.",
+    "file": "pages/home/cards/13-capybara-d.jsx",
+    "story": "metro-snapshot"
+  },
+  {
+    "page": "/",
+    "title": "Waffles for Two",
+    "date": "Mar 21, 2026",
+    "description": "We sat down for waffles, and I caught myself eating a little slower. I wanted a few more minutes across the table from you.",
+    "file": "pages/home/cards/14-shadow-stories.jsx",
+    "story": "small-cute-toy-copy"
+  },
+  {
+    "page": "/",
+    "title": "Cherries From Home",
+    "date": "Dec 2, 2025",
+    "description": "Homegrown cherries from my backyard, sent to Lisa because they were as beautiful as she is.",
+    "file": "pages/home/cards/15-traditional-incense-making.jsx",
+    "story": "traditional-incense-making"
+  },
+  {
+    "page": "/",
+    "title": "The Pizza That Made Us Laugh",
+    "date": "Jun 14, 2026",
+    "description": "A cold, dry sun-dried tomato pizza at a Church Street bakery wasn't for us, but it gave us a good laugh.",
+    "file": "pages/home/cards/16-we-are-going-to-xinjiang.jsx",
+    "story": "we-are-going-to-xinjiang"
+  },
+  {
+    "page": "/",
+    "title": "The Pizza That Made Us Laugh",
+    "date": "Jun 14, 2026",
+    "description": "A cold, dry sun-dried tomato pizza at a Church Street bakery wasn't for us, but it gave us a good laugh.",
+    "file": "pages/home/cards/17-we-are-going-to-xinjiang.jsx",
+    "story": "we-are-going-to-xinjiang"
+  },
+  {
+    "page": "/",
+    "title": "Ramen With You",
+    "date": "Nov 14, 2026",
+    "description": "A street-side ramen stop in Bengaluru: your favorite kind of food, a surprising taste for me, and a selfie together.",
+    "file": "pages/home/cards/18-yes-day-at-universal.jsx",
+    "story": "lucky-day"
+  },
+  {
+    "page": "/",
+    "title": "Ramen With You",
+    "date": "Nov 14, 2026",
+    "description": "A street-side ramen stop in Bengaluru: your favorite kind of food, a surprising taste for me, and a selfie together.",
+    "file": "pages/home/cards/19-yes-day-at-universal.jsx",
+    "story": "lucky-day"
+  }
+]

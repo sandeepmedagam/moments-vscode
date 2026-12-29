@@ -1,0 +1,544 @@
+{
+  "routes": [
+    {
+      "path": "/",
+      "id": "home",
+      "title": "LoveMoments - A Cozy Scrapbook for Your Stories.",
+      "description": "A warm, interactive table filled with your photos, handwritten notes, and custom objects. Add background music and relive your favorite moments in a uniquely personal way. Capture, arrange, and relive your favorite moments together. ",
+      "sections": [
+        "pages/home/sections/01-bg-texture-table.html",
+        "pages/home/sections/02-body.html",
+        "pages/home/sections/03-ssr-variant.html",
+        "pages/home/sections/04-ssr-variant.html",
+        "pages/home/sections/05-ssr-variant.html",
+        "pages/home/sections/06-ssr-variant.html",
+        "pages/home/sections/07-ssr-variant.html",
+        "pages/home/sections/08-ssr-variant.html",
+        "pages/home/sections/09-ssr-variant.html"
+      ],
+      "appears": 16
+    },
+    {
+      "path": "/timeline",
+      "id": "timeline",
+      "title": "Timeline - Your Story, Beautifully Told - LoveMoments ",
+      "description": "A warm, chronological scrapbook of us — little love moments arranged by date. Scroll, smile, and relive.",
+      "sections": [
+        "pages/timeline/chapters/chapter1.html",
+        "pages/timeline/chapters/chapter2.html",
+        "pages/timeline/chapters/chapter3.html",
+        "pages/timeline/chapters/chapter4.html",
+        "pages/timeline/chapters/chapter5.html",
+        "pages/timeline/sections/01-container.html"
+      ],
+      "appears": 42
+    },
+    {
+      "path": "/timeline/we-are-going-to-xinjiang",
+      "id": "timeline-we-are-going-to-xinjiang",
+      "title": "We are going to Xinjiang! - LoveMoments ",
+      "description": "Trip with you - Together, driving and strolling on the beautiful land",
+      "sections": [
+        "pages/timeline-we-are-going-to-xinjiang/sections/01-container.html",
+        "pages/timeline-we-are-going-to-xinjiang/sections/02-audio-pop-up.html"
+      ],
+      "appears": 4
+    },
+    {
+      "path": "/timeline/happy-birthday-2026",
+      "id": "timeline-happy-birthday-2026",
+      "title": "Happy Birthday to you! - LoveMoments ",
+      "description": "Trip with you - I hope to spend every birthday with you.",
+      "sections": [
+        "pages/timeline-happy-birthday-2026/sections/01-container.html",
+        "pages/timeline-happy-birthday-2026/sections/02-audio-pop-up.html"
+      ],
+      "appears": 4
+    },
+    {
+      "path": "/timeline/susu",
+      "id": "timeline-susu",
+      "title": "Su Su - LoveMoments ",
+      "description": "Encounter - She introduced him to SuSu restaurant, where he discovered that Southeast Asian cuisine was actually his favorite all along.",
+      "sections": [
+        "pages/timeline-susu/sections/01-container.html",
+        "pages/timeline-susu/sections/02-audio-pop-up.html"
+      ],
+      "appears": 4
+    },
+    {
+      "path": "/timeline/winter-solstice-dumplings",
+      "id": "timeline-winter-solstice-dumplings",
+      "title": "Winter Solstice Dumplings - LoveMoments ",
+      "description": "Encounter - She ordered his favorite dumplings for the winter solstice, believing that sharing this tradition would bring them warmth and good fortune.",
+      "sections": [
+        "pages/timeline-winter-solstice-dumplings/sections/01-container.html",
+        "pages/timeline-winter-solstice-dumplings/sections/02-audio-pop-up.html"
+      ],
+      "appears": 4
+    },
+    {
+      "path": "/timeline/shadow-stories-copy",
+      "id": "timeline-shadow-stories-copy",
+      "title": "Golden Autumn Steps - LoveMoments ",
+      "description": "Encounter - They walk side by side through a carpet of golden leaves, their matching white sneakers creating perfect harmony in autumn's embrace.",
+      "sections": [
+        "pages/timeline-shadow-stories-copy/sections/01-container.html",
+        "pages/timeline-shadow-stories-copy/sections/02-audio-pop-up.html"
+      ],
+      "appears": 4
+    },
+    {
+      "path": "/timeline/traditional-incense-making",
+      "id": "timeline-traditional-incense-making",
+      "title": "Traditional Incense Making - LoveMoments ",
+      "description": "Encounter - When Love Means Learning Together",
+      "sections": [
+        "pages/timeline-traditional-incense-making/sections/01-container.html",
+        "pages/timeline-traditional-incense-making/sections/02-audio-pop-up.html"
+      ],
+      "appears": 4
+    },
+    {
+      "path": "/timeline/twin-matcha-cones",
+      "id": "timeline-twin-matcha-cones",
+      "title": "Twin Matcha Cones - LoveMoments ",
+      "description": "Encounter - You shook my hand and said, \"It's okay, you'll have me from now on. :D\" ",
+      "sections": [
+        "pages/timeline-twin-matcha-cones/sections/01-container.html",
+        "pages/timeline-twin-matcha-cones/sections/02-audio-pop-up.html"
+      ],
+      "appears": 4
+    },
+    {
+      "path": "/timeline/heart-in-flight",
+      "id": "timeline-heart-in-flight",
+      "title": "Heart in Flight - LoveMoments ",
+      "description": "Encounter - He designs a Moments cover for her: a purple sky with a doodled paper plane and a smiling heart, launched from two fingers—small, sweet, and ready to carry their everyday wishes.",
+      "sections": [
+        "pages/timeline-heart-in-flight/sections/01-container.html",
+        "pages/timeline-heart-in-flight/sections/02-audio-pop-up.html"
+      ],
+      "appears": 5
+    },
+    {
+      "path": "/timeline/small-cute-toy-copy",
+      "id": "timeline-small-cute-toy-copy",
+      "title": "Shadow Stories - LoveMoments ",
+      "description": "Encounter - Their shadows intertwine on the autumn path while they walk with friends, capturing a moment when hearts were just beginning to discover each other.",
+      "sections": [
+        "pages/timeline-small-cute-toy-copy/sections/01-container.html",
+        "pages/timeline-small-cute-toy-copy/sections/02-audio-pop-up.html"
+      ],
+      "appears": 4
+    },
+    {
+      "path": "/timeline/small-cute-toy",
+      "id": "timeline-small-cute-toy",
+      "title": "Small cute toy - LoveMoments ",
+      "description": "Encounter - She carries the white fluffy puppy keychain he gave her when they first met, its pink heart a sweet reminder of new beginnings.",
+      "sections": [
+        "pages/timeline-small-cute-toy/sections/01-container.html",
+        "pages/timeline-small-cute-toy/sections/02-audio-pop-up.html"
+      ],
+      "appears": 4
+    },
+    {
+      "path": "/timeline/universal-christmas-wreath",
+      "id": "timeline-universal-christmas-wreath",
+      "title": "Universal Christmas Wreath - LoveMoments ",
+      "description": "The Yes - They pause beneath Universal’s Christmas wreath—red ribbons, poinsettias, and gold bells catching winter light—while their fresh “yes” glows warmer than the ornaments above them.",
+      "sections": [
+        "pages/timeline-universal-christmas-wreath/sections/01-container.html",
+        "pages/timeline-universal-christmas-wreath/sections/02-audio-pop-up.html"
+      ],
+      "appears": 4
+    },
+    {
+      "path": "/timeline/minion-claw-machine-victory",
+      "id": "timeline-minion-claw-machine-victory",
+      "title": "Minion Claw Machine Victory - LoveMoments ",
+      "description": "The Yes - When she saw him successfully grab this Minion from the claw machine, she knew with certainty that he was the one for her.",
+      "sections": [
+        "pages/timeline-minion-claw-machine-victory/sections/01-container.html",
+        "pages/timeline-minion-claw-machine-victory/sections/02-audio-pop-up.html"
+      ],
+      "appears": 4
+    },
+    {
+      "path": "/timeline/neon-drive-in-ride",
+      "id": "timeline-neon-drive-in-ride",
+      "title": "Neon Drive-In Ride - LoveMoments ",
+      "description": "The Yes - Go get on the motorcycle, I'll take a cool picture of you!",
+      "sections": [
+        "pages/timeline-neon-drive-in-ride/sections/01-container.html",
+        "pages/timeline-neon-drive-in-ride/sections/02-audio-pop-up.html"
+      ],
+      "appears": 4
+    },
+    {
+      "path": "/timeline/lucky-day",
+      "id": "timeline-lucky-day",
+      "title": "Yes Day at Universal - LoveMoments ",
+      "description": "The Yes - They lean cheek to cheek in the soft theater light, matching warm layers and calm smiles, looking snug and sweet as they wait for the show to start together.",
+      "sections": [
+        "pages/timeline-lucky-day/sections/01-container.html",
+        "pages/timeline-lucky-day/sections/02-audio-pop-up.html"
+      ],
+      "appears": 5
+    },
+    {
+      "path": "/timeline/tianjin-century-clock-countdown",
+      "id": "timeline-tianjin-century-clock-countdown",
+      "title": "Tianjin Century Clock Countdown - LoveMoments ",
+      "description": "Happy New Year - They celebrated New Year's Eve at Tianjin's iconic Century Clock, surrounded by heart balloons and city lights, exhausted but filled with pure joy.",
+      "sections": [
+        "pages/timeline-tianjin-century-clock-countdown/sections/01-container.html",
+        "pages/timeline-tianjin-century-clock-countdown/sections/02-audio-pop-up.html"
+      ],
+      "appears": 4
+    },
+    {
+      "path": "/timeline/christmas-apple-surprise",
+      "id": "timeline-christmas-apple-surprise",
+      "title": "Christmas Apple Surprise - LoveMoments ",
+      "description": "Happy New Year - She delighted him on Christmas Eve with what appeared to be a simple apple gift, but inside was a sweet chocolate surprise that made the moment even more special.",
+      "sections": [
+        "pages/timeline-christmas-apple-surprise/sections/01-container.html",
+        "pages/timeline-christmas-apple-surprise/sections/02-audio-pop-up.html"
+      ],
+      "appears": 4
+    },
+    {
+      "path": "/timeline/new-year-love-balloon",
+      "id": "timeline-new-year-love-balloon",
+      "title": "New Year Love Balloon - LoveMoments ",
+      "description": "Happy New Year - They released a heart-shaped balloon inscribed with ancient Chinese poetry into the Tianjin night sky, marking their transition from 2024 to 2025 together.",
+      "sections": [
+        "pages/timeline-new-year-love-balloon/sections/01-container.html",
+        "pages/timeline-new-year-love-balloon/sections/02-audio-pop-up.html"
+      ],
+      "appears": 5
+    },
+    {
+      "path": "/timeline/little-tree-glow",
+      "id": "timeline-little-tree-glow",
+      "title": "Little Tree Glow - LoveMoments ",
+      "description": "Happy New Year - They set a tiny Christmas tree on the table; warm lights pool around the base, red ribbons and baubles wink, and gifts wait nearby while a guitar leans quietly in the corner.",
+      "sections": [
+        "pages/timeline-little-tree-glow/sections/01-container.html",
+        "pages/timeline-little-tree-glow/sections/02-audio-pop-up.html"
+      ],
+      "appears": 5
+    },
+    {
+      "path": "/timeline/first-co-op-adventure",
+      "id": "timeline-first-co-op-adventure",
+      "title": "First Co-op Adventure - LoveMoments ",
+      "description": "It Takes Two - They discovered their first cooperative gaming experience with \"It Takes Two,\" learning to encourage each other through every challenge and celebrate victories together.",
+      "sections": [
+        "pages/timeline-first-co-op-adventure/sections/01-container.html",
+        "pages/timeline-first-co-op-adventure/sections/02-audio-pop-up.html"
+      ],
+      "appears": 4
+    },
+    {
+      "path": "/timeline/birthday-wish-moment",
+      "id": "timeline-birthday-wish-moment",
+      "title": "Birthday Wish Moment - LoveMoments ",
+      "description": "It Takes Two - She closed her eyes and made a heartfelt wish over her strawberry birthday cake, while he silently hoped for her eternal happiness and health.",
+      "sections": [
+        "pages/timeline-birthday-wish-moment/sections/01-container.html",
+        "pages/timeline-birthday-wish-moment/sections/02-audio-pop-up.html"
+      ],
+      "appears": 4
+    },
+    {
+      "path": "/timeline/my-birthday-2025",
+      "id": "timeline-my-birthday-2025",
+      "title": "My Birthday 2025 - LoveMoments ",
+      "description": "It Takes Two - He wore his golden birthday crown with pure joy, holding the precious cake she made while treasuring her expensive skateboard gift that showed how much she supported his passions.",
+      "sections": [
+        "pages/timeline-my-birthday-2025/sections/01-container.html",
+        "pages/timeline-my-birthday-2025/sections/02-audio-pop-up.html"
+      ],
+      "appears": 4
+    },
+    {
+      "path": "/timeline/concert-love-story",
+      "id": "timeline-concert-love-story",
+      "title": "Concert Love Story - LoveMoments ",
+      "description": "It Takes Two - They felt incredibly lucky to experience their teenage favorite music together at 30, wearing matching pink sunglasses and sharing the magic of live music.",
+      "sections": [
+        "pages/timeline-concert-love-story/sections/01-container.html",
+        "pages/timeline-concert-love-story/sections/02-audio-pop-up.html"
+      ],
+      "appears": 4
+    },
+    {
+      "path": "/timeline/birthday-skateboard",
+      "id": "timeline-birthday-skateboard",
+      "title": "Birthday Skateboard - LoveMoments ",
+      "description": "It Takes Two - She surprised him with amazing skateboards for his birthday, her thoughtful support for his passion making him feel truly loved and understood.",
+      "sections": [
+        "pages/timeline-birthday-skateboard/sections/01-container.html",
+        "pages/timeline-birthday-skateboard/sections/02-audio-pop-up.html"
+      ],
+      "appears": 4
+    },
+    {
+      "path": "/timeline/moving-day-flowers",
+      "id": "timeline-moving-day-flowers",
+      "title": "Moving Day Flowers - LoveMoments ",
+      "description": "It Takes Two - She surprised him with a beautiful bouquet of white roses and blue hydrangeas to celebrate their moving day, turning a stressful moment into something sweet and memorable.",
+      "sections": [
+        "pages/timeline-moving-day-flowers/sections/01-container.html",
+        "pages/timeline-moving-day-flowers/sections/02-audio-pop-up.html"
+      ],
+      "appears": 5
+    },
+    {
+      "path": "/timeline/love-breakfast",
+      "id": "timeline-love-breakfast",
+      "title": "Love breakfast - LoveMoments ",
+      "description": "It Takes Two - They set out twin plates—savory pancake, sunny egg, and pink-edged ham—with iced coffees to match; a small, cozy breakfast ritual that starts the day warm and easy.",
+      "sections": [
+        "pages/timeline-love-breakfast/sections/01-container.html",
+        "pages/timeline-love-breakfast/sections/02-audio-pop-up.html"
+      ],
+      "appears": 4
+    },
+    {
+      "path": "/timeline/yunnan-temple-blessing-card",
+      "id": "timeline-yunnan-temple-blessing-card",
+      "title": " Yunnan Temple Blessing Card - LoveMoments ",
+      "description": "Trip with you - During our romantic trip to Yunnan, she carefully wrote their shared dreams on the pink heart-shaped blessing card, hoping the ancient temple would bless their journey together.",
+      "sections": [
+        "pages/timeline-yunnan-temple-blessing-card/sections/01-container.html",
+        "pages/timeline-yunnan-temple-blessing-card/sections/02-audio-pop-up.html"
+      ],
+      "appears": 4
+    },
+    {
+      "path": "/timeline/sunset",
+      "id": "timeline-sunset",
+      "title": "Shichahai Sunset - LoveMoments ",
+      "description": "Trip with you - They linger by the water as the lake turns honey-gold; the sun slips behind bare trees and old rooftops, boats doze at the pier, and two tiny ducks stitch soft ripples across the evening.\n",
+      "sections": [
+        "pages/timeline-sunset/sections/01-container.html",
+        "pages/timeline-sunset/sections/02-audio-pop-up.html"
+      ],
+      "appears": 4
+    },
+    {
+      "path": "/timeline/erhai-lake-quiet-moments",
+      "id": "timeline-erhai-lake-quiet-moments",
+      "title": "Erhai Lake Quiet Moments - LoveMoments ",
+      "description": "Trip with you - They sat peacefully by Erhai Lake's crystal waters, her gentle and understanding nature making every shared moment feel perfectly serene and complete.",
+      "sections": [
+        "pages/timeline-erhai-lake-quiet-moments/sections/01-container.html",
+        "pages/timeline-erhai-lake-quiet-moments/sections/02-audio-pop-up.html"
+      ],
+      "appears": 4
+    },
+    {
+      "path": "/timeline/yunnan-morning-together",
+      "id": "timeline-yunnan-morning-together",
+      "title": "Yunnan Morning Together - LoveMoments ",
+      "description": "Trip with you - She reluctantly woke up early despite hating mornings, but stayed by his side to watch their first Yunnan sunrise paint the lake in golden hues.",
+      "sections": [
+        "pages/timeline-yunnan-morning-together/sections/01-container.html",
+        "pages/timeline-yunnan-morning-together/sections/02-audio-pop-up.html"
+      ],
+      "appears": 4
+    },
+    {
+      "path": "/timeline/jade-dragon-snow-mountain-love",
+      "id": "timeline-jade-dragon-snow-mountain-love",
+      "title": "Jade Dragon Snow Mountain Love - LoveMoments ",
+      "description": "Trip with you - They shared pure joy beneath Jade Dragon Snow Mountain's majestic peaks, her kind heart shining as brightly as the snow-capped summits above them.",
+      "sections": [
+        "pages/timeline-jade-dragon-snow-mountain-love/sections/01-container.html",
+        "pages/timeline-jade-dragon-snow-mountain-love/sections/02-audio-pop-up.html"
+      ],
+      "appears": 4
+    },
+    {
+      "path": "/timeline/capybara-d",
+      "id": "timeline-capybara-d",
+      "title": "Capybara : D - LoveMoments ",
+      "description": "Trip with you - She gently offered corn to a friendly capybara at Beijing Wildlife Park, her kind heart shining through this tender moment of connection.",
+      "sections": [
+        "pages/timeline-capybara-d/sections/01-container.html",
+        "pages/timeline-capybara-d/sections/02-audio-pop-up.html"
+      ],
+      "appears": 4
+    },
+    {
+      "path": "/timeline/why-doesn-t-piggy-look-at-me",
+      "id": "timeline-why-doesn-t-piggy-look-at-me",
+      "title": "Why doesn't Piggy look at me? - LoveMoments ",
+      "description": "Trip with you - She hugs a giant pink pig balloon at a sunny seaside plaza, eyes bright while vendors and couples bustle behind her, framed by a playful sculpture and soft blue sky.",
+      "sections": [
+        "pages/timeline-why-doesn-t-piggy-look-at-me/sections/01-container.html",
+        "pages/timeline-why-doesn-t-piggy-look-at-me/sections/02-audio-pop-up.html"
+      ],
+      "appears": 4
+    },
+    {
+      "path": "/timeline/bluewaves",
+      "id": "timeline-bluewaves",
+      "title": "Bluewaves - LoveMoments ",
+      "description": "Trip with you - She leans on the rail in soft seaside light, watching a weathered freighter drift by while little boats blink in the distance; a quiet call, a quieter smile, and an easy breeze.\n",
+      "sections": [
+        "pages/timeline-bluewaves/sections/01-container.html",
+        "pages/timeline-bluewaves/sections/02-audio-pop-up.html"
+      ],
+      "appears": 4
+    },
+    {
+      "path": "/timeline/ditan-green-bag-joy",
+      "id": "timeline-ditan-green-bag-joy",
+      "title": "Green Bag Joy - LoveMoments ",
+      "description": "Trip with you - She couldn't contain her excitement after getting a beautiful green bag at Beijing's Temple of Earth, her bright smile radiating pure happiness.",
+      "sections": [
+        "pages/timeline-ditan-green-bag-joy/sections/01-container.html",
+        "pages/timeline-ditan-green-bag-joy/sections/02-audio-pop-up.html"
+      ],
+      "appears": 4
+    },
+    {
+      "path": "/timeline/weihai-sunset-serenity",
+      "id": "timeline-weihai-sunset-serenity",
+      "title": "Weihai Sunset Serenity - LoveMoments ",
+      "description": "Trip with you - They watched the golden sunset by Weihai's Bluewaves shipwreck, their joined hands and peaceful hearts creating a moment of pure contentment.",
+      "sections": [
+        "pages/timeline-weihai-sunset-serenity/sections/01-container.html",
+        "pages/timeline-weihai-sunset-serenity/sections/02-audio-pop-up.html"
+      ],
+      "appears": 4
+    },
+    {
+      "path": "/timeline/tanzhe-temple-anniversary",
+      "id": "timeline-tanzhe-temple-anniversary",
+      "title": "Tanzhe Temple Anniversary - LoveMoments ",
+      "description": "Trip with you - We celebrated the first anniversary at Beijing's Tanzhe Temple, and golden autumn leaves danced overhead.",
+      "sections": [
+        "pages/timeline-tanzhe-temple-anniversary/sections/01-container.html",
+        "pages/timeline-tanzhe-temple-anniversary/sections/02-audio-pop-up.html"
+      ],
+      "appears": 4
+    },
+    {
+      "path": "/timeline/happy-new-year-2026",
+      "id": "timeline-happy-new-year-2026",
+      "title": "Happy New Year 2026 - LoveMoments ",
+      "description": "Trip with you - The little stickers we put on the door are really cute.",
+      "sections": [
+        "pages/timeline-happy-new-year-2026/sections/01-container.html",
+        "pages/timeline-happy-new-year-2026/sections/02-audio-pop-up.html"
+      ],
+      "appears": 4
+    },
+    {
+      "path": "/404",
+      "id": "404",
+      "title": "Page Not Found - LoveMoments",
+      "description": "Looks like this page has wandered off.",
+      "sections": [
+        "pages/404/sections/01-hero-section.html"
+      ],
+      "appears": 5
+    }
+  ],
+  "componentFragments": {
+    "layout": [
+      "components/bg-texture-table-9c4da51e75.html",
+      "components/layout-010d5fe736.html",
+      "components/layout-0555275247.html",
+      "components/layout-05ef44c8df.html",
+      "components/layout-0687822859.html",
+      "components/layout-073831551d.html",
+      "components/layout-10734a960c.html",
+      "components/layout-19f124f487.html",
+      "components/layout-1cf56926d6.html",
+      "components/layout-1dbf6c7f00.html",
+      "components/layout-2c55612ef4.html",
+      "components/layout-2f4ce82947.html",
+      "components/layout-30ae180e25.html",
+      "components/layout-34e80f37c9.html",
+      "components/layout-35f559ea5d.html",
+      "components/layout-3666d1e4a1.html",
+      "components/layout-36ad39f48c.html",
+      "components/layout-38c37e8273.html",
+      "components/layout-3bc88e0010.html",
+      "components/layout-3e63505184.html",
+      "components/layout-4418811249.html",
+      "components/layout-4af0644e8c.html",
+      "components/layout-4db6141e87.html",
+      "components/layout-571e7ed53a.html",
+      "components/layout-5d3460518c.html",
+      "components/layout-5d97e79fa1.html",
+      "components/layout-645245162d.html",
+      "components/layout-676e28fe17.html",
+      "components/layout-6899f12842.html",
+      "components/layout-6f9fe873b2.html",
+      "components/layout-71a01a724d.html",
+      "components/layout-75cc2ee353.html",
+      "components/layout-760beb94e1.html",
+      "components/layout-792618b04b.html",
+      "components/layout-7ad0cfcaa4.html",
+      "components/layout-82a1cc0086.html",
+      "components/layout-86799ac529.html",
+      "components/layout-897fe26307.html",
+      "components/layout-90e874bc13.html",
+      "components/layout-9247e0bd0b.html",
+      "components/layout-93914e16bd.html",
+      "components/layout-9405a59c42.html",
+      "components/layout-9f065f8778.html",
+      "components/layout-9f97d02fd7.html",
+      "components/layout-a23da546cd.html",
+      "components/layout-a2ef91d47c.html",
+      "components/layout-acb6b4c3ad.html",
+      "components/layout-ae6c0c18f9.html",
+      "components/layout-bd3657b461.html",
+      "components/layout-bf06433577.html",
+      "components/layout-c44aea69ee.html",
+      "components/layout-c88381f110.html",
+      "components/layout-cf2bd5fe9d.html",
+      "components/layout-d36d840d63.html",
+      "components/layout-d39546dbeb.html",
+      "components/layout-d78f3b6c96.html",
+      "components/layout-d92f4338dc.html",
+      "components/layout-d98e4fd023.html",
+      "components/layout-da4254e3b8.html",
+      "components/layout-dca5250120.html",
+      "components/layout-e2422bf1f7.html",
+      "components/layout-e47724236a.html",
+      "components/layout-e87348d7cb.html",
+      "components/layout-f079fb16f8.html",
+      "components/layout-f8ffefa23f.html",
+      "components/layout-fd952218e6.html",
+      "components/shadow-bg-97bb16ebaa.html"
+    ],
+    "header": [
+      "components/header-2233309c24.html",
+      "components/header-6ca6a749dc.html",
+      "components/header-d4a30c95a8.html",
+      "components/header-e711d3a787.html"
+    ],
+    "footer": [
+      "components/footer-9503c52b65.html",
+      "components/footer-b00d6c711b.html"
+    ]
+  },
+  "cardFragments": 56,
+  "imagesFonts": 122,
+  "originalRuntime": [
+    "React",
+    "Motion",
+    "Framer generated CSS",
+    "custom record player and clock code"
+  ],
+  "soundtrack": "Excluded; player accepts local user-selected files only."
+}

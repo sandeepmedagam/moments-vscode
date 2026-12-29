@@ -1,0 +1,29 @@
+{
+  "name": "lovemoments-local",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Interactive React scrapbook table with draggable cards and an in-page story reader.",
+  "engines": {
+    "node": "22.x"
+  },
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "start": "node scripts/dev.mjs",
+    "build": "node scripts/build.mjs",
+    "preview": "node scripts/dev.mjs --dist",
+    "check": "npm run build && node scripts/check.mjs",
+    "parity": "node scripts/parity.mjs",
+    "test": "npm run check && node scripts/test.mjs"
+  },
+  "dependencies": {
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2",
+    "playwright": "^1.66.1",
+    "pngjs": "^7.0.0",
+    "prettier": "^3.10.3"
+  }
+}

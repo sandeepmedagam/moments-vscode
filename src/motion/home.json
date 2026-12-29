@@ -1,0 +1,2003 @@
+{
+  "1otp0u2": {
+    "default": {
+      "initial": {
+        "opacity": 0.001,
+        "rotate": 0,
+        "rotateX": 0,
+        "rotateY": 0,
+        "scale": 1,
+        "skewX": 0,
+        "skewY": 0,
+        "x": 0,
+        "y": 0
+      },
+      "animate": {
+        "opacity": 1,
+        "rotate": 0,
+        "rotateX": 0,
+        "rotateY": 0,
+        "scale": 1,
+        "skewX": 0,
+        "skewY": 0,
+        "transition": {
+          "delay": 0.6,
+          "duration": 0.7,
+          "ease": [
+            0.44,
+            0,
+            0.56,
+            1
+          ],
+          "type": "tween"
+        },
+        "x": 0,
+        "y": 0
+      }
+    }
+  },
+  "1vjt3ia": {
+    "default": {
+      "initial": {
+        "opacity": 0.001,
+        "rotate": 0,
+        "rotateX": 0,
+        "rotateY": 0,
+        "scale": 1,
+        "skewX": 0,
+        "skewY": 0,
+        "x": 0,
+        "y": 0
+      },
+      "animate": {
+        "opacity": 1,
+        "rotate": 0,
+        "rotateX": 0,
+        "rotateY": 0,
+        "scale": 1,
+        "skewX": 0,
+        "skewY": 0,
+        "transition": {
+          "delay": 1,
+          "duration": 0.7,
+          "ease": [
+            0.44,
+            0,
+            0.56,
+            1
+          ],
+          "type": "tween"
+        },
+        "x": 0,
+        "y": 0
+      },
+      "transformTemplate": "translate(-50%, -50%) __Appear_Animation_Transform__"
+    },
+    "1h9c3fm": {
+      "initial": {
+        "opacity": 0.001,
+        "rotate": 0,
+        "rotateX": 0,
+        "rotateY": 0,
+        "scale": 1,
+        "skewX": 0,
+        "skewY": 0,
+        "x": 0,
+        "y": 0
+      },
+      "animate": {
+        "opacity": 1,
+        "rotate": 0,
+        "rotateX": 0,
+        "rotateY": 0,
+        "scale": 1,
+        "skewX": 0,
+        "skewY": 0,
+        "transition": {
+          "delay": 1,
+          "duration": 0.7,
+          "ease": [
+            0.44,
+            0,
+            0.56,
+            1
+          ],
+          "type": "tween"
+        },
+        "x": 0,
+        "y": 0
+      },
+      "transformTemplate": "translate(-50%, -50%) __Appear_Animation_Transform__"
+    },
+    "1numcqo": {
+      "initial": {
+        "opacity": 0.001,
+        "rotate": 0,
+        "rotateX": 0,
+        "rotateY": 0,
+        "scale": 1,
+        "skewX": 0,
+        "skewY": 0,
+        "x": 0,
+        "y": 0
+      },
+      "animate": {
+        "opacity": 1,
+        "rotate": 0,
+        "rotateX": 0,
+        "rotateY": 0,
+        "scale": 1,
+        "skewX": 0,
+        "skewY": 0,
+        "transition": {
+          "delay": 1,
+          "duration": 0.7,
+          "ease": [
+            0.44,
+            0,
+            0.56,
+            1
+          ],
+          "type": "tween"
+        },
+        "x": 0,
+        "y": 0
+      },
+      "transformTemplate": "translateX(-50%) __Appear_Animation_Transform__"
+    },
+    "830bcf": {
+      "initial": {
+        "opacity": 0.001,
+        "rotate": 0,
+        "rotateX": 0,
+        "rotateY": 0,
+        "scale": 1,
+        "skewX": 0,
+        "skewY": 0,
+        "x": 0,
+        "y": 0
+      },
+      "animate": {
+        "opacity": 1,
+        "rotate": 0,
+        "rotateX": 0,
+        "rotateY": 0,
+        "scale": 1,
+        "skewX": 0,
+        "skewY": 0,
+        "transition": {
+          "delay": 1,
+          "duration": 0.7,
+          "ease": [
+            0.44,
+            0,
+            0.56,
+            1
+          ],
+          "type": "tween"
+        },
+        "x": 0,
+        "y": 0
+      },
+      "transformTemplate": "translateX(-50%) __Appear_Animation_Transform__"
+    }
+  },
+  "i0zbc5": {
+    "default": {
+      "initial": {
+        "opacity": 0.001,
+        "rotate": 0,
+        "rotateX": 0,
+        "rotateY": 0,
+        "scale": 1,
+        "skewX": 0,
+        "skewY": 0,
+        "x": -360,
+        "y": 500
+      },
+      "animate": {
+        "opacity": 1,
+        "rotate": 0,
+        "rotateX": 0,
+        "rotateY": 0,
+        "scale": 1,
+        "skewX": 0,
+        "skewY": 0,
+        "transition": {
+          "delay": 1,
+          "duration": 0.45,
+          "ease": [
+            0.12,
+            0.23,
+            0.5,
+            1
+          ],
+          "type": "tween"
+        },
+        "x": 0,
+        "y": 0
+      },
+      "transformTemplate": "translateX(-50%) __Appear_Animation_Transform__"
+    },
+    "1h9c3fm": {
+      "initial": {
+        "opacity": 0.001,
+        "rotate": 0,
+        "rotateX": 0,
+        "rotateY": 0,
+        "scale": 1,
+        "skewX": 0,
+        "skewY": 0,
+        "x": -360,
+        "y": 500
+      },
+      "animate": {
+        "opacity": 1,
+        "rotate": 0,
+        "rotateX": 0,
+        "rotateY": 0,
+        "scale": 1,
+        "skewX": 0,
+        "skewY": 0,
+        "transition": {
+          "delay": 1,
+          "duration": 0.45,
+          "ease": [
+            0.12,
+            0.23,
+            0.5,
+            1
+          ],
+          "type": "tween"
+        },
+        "x": 0,
+        "y": 0
+      },
+      "transformTemplate": "translateX(-50%) __Appear_Animation_Transform__"
+    },
+    "830bcf": {
+      "initial": {
+        "opacity": 0.001,
+        "rotate": 0,
+        "rotateX": 0,
+        "rotateY": 0,
+        "scale": 1,
+        "skewX": 0,
+        "skewY": 0,
+        "x": -360,
+        "y": 500
+      },
+      "animate": {
+        "opacity": 1,
+        "rotate": 0,
+        "rotateX": 0,
+        "rotateY": 0,
+        "scale": 1,
+        "skewX": 0,
+        "skewY": 0,
+        "transition": {
+          "delay": 1,
+          "duration": 0.45,
+          "ease": [
+            0.12,
+            0.23,
+            0.5,
+            1
+          ],
+          "type": "tween"
+        },
+        "x": 0,
+        "y": 0
+      },
+      "transformTemplate": "translateX(-50%) __Appear_Animation_Transform__"
+    },
+    "1numcqo": {
+      "initial": {
+        "opacity": 0.001,
+        "rotate": 0,
+        "rotateX": 0,
+        "rotateY": 0,
+        "scale": 1,
+        "skewX": 0,
+        "skewY": 0,
+        "x": -360,
+        "y": 500
+      },
+      "animate": {
+        "opacity": 1,
+        "rotate": 0,
+        "rotateX": 0,
+        "rotateY": 0,
+        "scale": 0.8,
+        "skewX": 0,
+        "skewY": 0,
+        "transition": {
+          "delay": 1,
+          "duration": 0.45,
+          "ease": [
+            0.12,
+            0.23,
+            0.5,
+            1
+          ],
+          "type": "tween"
+        },
+        "x": 0,
+        "y": 0
+      },
+      "transformTemplate": "translateX(-50%) __Appear_Animation_Transform__"
+    }
+  },
+  "1brautx": {
+    "default": {
+      "initial": {
+        "opacity": 0.001,
+        "rotate": 0,
+        "rotateX": 0,
+        "rotateY": 0,
+        "scale": 1,
+        "skewX": 0,
+        "skewY": 0,
+        "x": -571,
+        "y": 550
+      },
+      "animate": {
+        "opacity": 1,
+        "rotate": 0,
+        "rotateX": 0,
+        "rotateY": 0,
+        "scale": 1,
+        "skewX": 0,
+        "skewY": 0,
+        "transition": {
+          "delay": 1,
+          "duration": 0.6,
+          "ease": [
+            0.12,
+            0.23,
+            0.5,
+            1
+          ],
+          "type": "tween"
+        },
+        "x": 0,
+        "y": 0
+      },
+      "transformTemplate": "translateX(-50%) __Appear_Animation_Transform__"
+    },
+    "1h9c3fm": {
+      "initial": {
+        "opacity": 0.001,
+        "rotate": 0,
+        "rotateX": 0,
+        "rotateY": 0,
+        "scale": 1,
+        "skewX": 0,
+        "skewY": 0,
+        "x": -571,
+        "y": 550
+      },
+      "animate": {
+        "opacity": 1,
+        "rotate": 0,
+        "rotateX": 0,
+        "rotateY": 0,
+        "scale": 1,
+        "skewX": 0,
+        "skewY": 0,
+        "transition": {
+          "delay": 1,
+          "duration": 0.6,
+          "ease": [
+            0.12,
+            0.23,
+            0.5,
+            1
+          ],
+          "type": "tween"
+        },
+        "x": 0,
+        "y": 0
+      },
+      "transformTemplate": "translateX(-50%) __Appear_Animation_Transform__"
+    },
+    "830bcf": {
+      "initial": {
+        "opacity": 0.001,
+        "rotate": 0,
+        "rotateX": 0,
+        "rotateY": 0,
+        "scale": 1,
+        "skewX": 0,
+        "skewY": 0,
+        "x": -571,
+        "y": 550
+      },
+      "animate": {
+        "opacity": 1,
+        "rotate": 0,
+        "rotateX": 0,
+        "rotateY": 0,
+        "scale": 1,
+        "skewX": 0,
+        "skewY": 0,
+        "transition": {
+          "delay": 1,
+          "duration": 0.6,
+          "ease": [
+            0.12,
+            0.23,
+            0.5,
+            1
+          ],
+          "type": "tween"
+        },
+        "x": 0,
+        "y": 0
+      },
+      "transformTemplate": "translateX(-50%) __Appear_Animation_Transform__"
+    },
+    "1numcqo": {
+      "initial": {
+        "opacity": 0.001,
+        "rotate": 0,
+        "rotateX": 0,
+        "rotateY": 0,
+        "scale": 1,
+        "skewX": 0,
+        "skewY": 0,
+        "x": -571,
+        "y": 550
+      },
+      "animate": {
+        "opacity": 1,
+        "rotate": 0,
+        "rotateX": 0,
+        "rotateY": 0,
+        "scale": 0.8,
+        "skewX": 0,
+        "skewY": 0,
+        "transition": {
+          "delay": 1,
+          "duration": 0.6,
+          "ease": [
+            0.12,
+            0.23,
+            0.5,
+            1
+          ],
+          "type": "tween"
+        },
+        "x": 0,
+        "y": 0
+      },
+      "transformTemplate": "translateX(-50%) __Appear_Animation_Transform__"
+    }
+  },
+  "wiaxao": {
+    "default": {
+      "initial": {
+        "opacity": 0.001,
+        "rotate": 0,
+        "rotateX": 0,
+        "rotateY": 0,
+        "scale": 1,
+        "skewX": 0,
+        "skewY": 0,
+        "x": 580,
+        "y": 500
+      },
+      "animate": {
+        "opacity": 1,
+        "rotate": 0,
+        "rotateX": 0,
+        "rotateY": 0,
+        "scale": 1,
+        "skewX": 0,
+        "skewY": 0,
+        "transition": {
+          "delay": 1,
+          "duration": 0.6,
+          "ease": [
+            0.12,
+            0.23,
+            0.5,
+            1
+          ],
+          "type": "tween"
+        },
+        "x": 0,
+        "y": 0
+      },
+      "transformTemplate": "translateX(-50%) __Appear_Animation_Transform__"
+    },
+    "1h9c3fm": {
+      "initial": {
+        "opacity": 0.001,
+        "rotate": 0,
+        "rotateX": 0,
+        "rotateY": 0,
+        "scale": 1,
+        "skewX": 0,
+        "skewY": 0,
+        "x": 580,
+        "y": 500
+      },
+      "animate": {
+        "opacity": 1,
+        "rotate": 0,
+        "rotateX": 0,
+        "rotateY": 0,
+        "scale": 1,
+        "skewX": 0,
+        "skewY": 0,
+        "transition": {
+          "delay": 1,
+          "duration": 0.6,
+          "ease": [
+            0.12,
+            0.23,
+            0.5,
+            1
+          ],
+          "type": "tween"
+        },
+        "x": 0,
+        "y": 0
+      },
+      "transformTemplate": "translateX(-50%) __Appear_Animation_Transform__"
+    },
+    "830bcf": {
+      "initial": {
+        "opacity": 0.001,
+        "rotate": 0,
+        "rotateX": 0,
+        "rotateY": 0,
+        "scale": 1,
+        "skewX": 0,
+        "skewY": 0,
+        "x": 580,
+        "y": 500
+      },
+      "animate": {
+        "opacity": 1,
+        "rotate": 0,
+        "rotateX": 0,
+        "rotateY": 0,
+        "scale": 1,
+        "skewX": 0,
+        "skewY": 0,
+        "transition": {
+          "delay": 1,
+          "duration": 0.6,
+          "ease": [
+            0.12,
+            0.23,
+            0.5,
+            1
+          ],
+          "type": "tween"
+        },
+        "x": 0,
+        "y": 0
+      },
+      "transformTemplate": "translateX(-50%) __Appear_Animation_Transform__"
+    },
+    "1numcqo": {
+      "initial": {
+        "opacity": 0.001,
+        "rotate": 0,
+        "rotateX": 0,
+        "rotateY": 0,
+        "scale": 1,
+        "skewX": 0,
+        "skewY": 0,
+        "x": 580,
+        "y": 500
+      },
+      "animate": {
+        "opacity": 1,
+        "rotate": 0,
+        "rotateX": 0,
+        "rotateY": 0,
+        "scale": 0.8,
+        "skewX": 0,
+        "skewY": 0,
+        "transition": {
+          "delay": 1,
+          "duration": 0.6,
+          "ease": [
+            0.12,
+            0.23,
+            0.5,
+            1
+          ],
+          "type": "tween"
+        },
+        "x": 0,
+        "y": 0
+      },
+      "transformTemplate": "translateX(-50%) __Appear_Animation_Transform__"
+    }
+  },
+  "1x1twuj": {
+    "default": {
+      "initial": {
+        "opacity": 0.001,
+        "rotate": 0,
+        "rotateX": 0,
+        "rotateY": 0,
+        "scale": 1,
+        "skewX": 0,
+        "skewY": 0,
+        "x": 400,
+        "y": 720
+      },
+      "animate": {
+        "opacity": 1,
+        "rotate": 0,
+        "rotateX": 0,
+        "rotateY": 0,
+        "scale": 1,
+        "skewX": 0,
+        "skewY": 0,
+        "transition": {
+          "delay": 1,
+          "duration": 0.72,
+          "ease": [
+            0.12,
+            0.23,
+            0.5,
+            1
+          ],
+          "type": "tween"
+        },
+        "x": 0,
+        "y": 0
+      },
+      "transformTemplate": "translateX(-50%) __Appear_Animation_Transform__"
+    },
+    "1h9c3fm": {
+      "initial": {
+        "opacity": 0.001,
+        "rotate": 0,
+        "rotateX": 0,
+        "rotateY": 0,
+        "scale": 1,
+        "skewX": 0,
+        "skewY": 0,
+        "x": 400,
+        "y": 720
+      },
+      "animate": {
+        "opacity": 1,
+        "rotate": 0,
+        "rotateX": 0,
+        "rotateY": 0,
+        "scale": 1,
+        "skewX": 0,
+        "skewY": 0,
+        "transition": {
+          "delay": 1,
+          "duration": 0.72,
+          "ease": [
+            0.12,
+            0.23,
+            0.5,
+            1
+          ],
+          "type": "tween"
+        },
+        "x": 0,
+        "y": 0
+      },
+      "transformTemplate": "translateX(-50%) __Appear_Animation_Transform__"
+    },
+    "1numcqo": {
+      "initial": {
+        "opacity": 0.001,
+        "rotate": 0,
+        "rotateX": 0,
+        "rotateY": 0,
+        "scale": 1,
+        "skewX": 0,
+        "skewY": 0,
+        "x": 400,
+        "y": 720
+      },
+      "animate": {
+        "opacity": 1,
+        "rotate": 0,
+        "rotateX": 0,
+        "rotateY": 0,
+        "scale": 0.8,
+        "skewX": 0,
+        "skewY": 0,
+        "transition": {
+          "delay": 1,
+          "duration": 0.72,
+          "ease": [
+            0.12,
+            0.23,
+            0.5,
+            1
+          ],
+          "type": "tween"
+        },
+        "x": 0,
+        "y": 0
+      },
+      "transformTemplate": "translateX(-50%) __Appear_Animation_Transform__"
+    },
+    "830bcf": {
+      "initial": {
+        "opacity": 0.001,
+        "rotate": 0,
+        "rotateX": 0,
+        "rotateY": 0,
+        "scale": 1,
+        "skewX": 0,
+        "skewY": 0,
+        "x": 400,
+        "y": 720
+      },
+      "animate": {
+        "opacity": 1,
+        "rotate": 0,
+        "rotateX": 0,
+        "rotateY": 0,
+        "scale": 0.5,
+        "skewX": 0,
+        "skewY": 0,
+        "transition": {
+          "delay": 1,
+          "duration": 0.72,
+          "ease": [
+            0.12,
+            0.23,
+            0.5,
+            1
+          ],
+          "type": "tween"
+        },
+        "x": 0,
+        "y": 0
+      },
+      "transformTemplate": "translateX(-50%) __Appear_Animation_Transform__"
+    }
+  },
+  "18smwfy": {
+    "default": {
+      "initial": {
+        "opacity": 0.001,
+        "rotate": 0,
+        "rotateX": 0,
+        "rotateY": 0,
+        "scale": 1,
+        "skewX": 0,
+        "skewY": 0,
+        "x": 207,
+        "y": 500
+      },
+      "animate": {
+        "opacity": 1,
+        "rotate": 0,
+        "rotateX": 0,
+        "rotateY": 0,
+        "scale": 1,
+        "skewX": 0,
+        "skewY": 0,
+        "transition": {
+          "delay": 1,
+          "duration": 0.45,
+          "ease": [
+            0.12,
+            0.23,
+            0.5,
+            1
+          ],
+          "type": "tween"
+        },
+        "x": 0,
+        "y": 0
+      },
+      "transformTemplate": "translateX(-50%) __Appear_Animation_Transform__"
+    },
+    "1h9c3fm": {
+      "initial": {
+        "opacity": 0.001,
+        "rotate": 0,
+        "rotateX": 0,
+        "rotateY": 0,
+        "scale": 1,
+        "skewX": 0,
+        "skewY": 0,
+        "x": 207,
+        "y": 500
+      },
+      "animate": {
+        "opacity": 1,
+        "rotate": 0,
+        "rotateX": 0,
+        "rotateY": 0,
+        "scale": 1,
+        "skewX": 0,
+        "skewY": 0,
+        "transition": {
+          "delay": 1,
+          "duration": 0.45,
+          "ease": [
+            0.12,
+            0.23,
+            0.5,
+            1
+          ],
+          "type": "tween"
+        },
+        "x": 0,
+        "y": 0
+      },
+      "transformTemplate": "translateX(-50%) __Appear_Animation_Transform__"
+    },
+    "1numcqo": {
+      "initial": {
+        "opacity": 0.001,
+        "rotate": 0,
+        "rotateX": 0,
+        "rotateY": 0,
+        "scale": 1,
+        "skewX": 0,
+        "skewY": 0,
+        "x": 207,
+        "y": 500
+      },
+      "animate": {
+        "opacity": 1,
+        "rotate": 0,
+        "rotateX": 0,
+        "rotateY": 0,
+        "scale": 0.8,
+        "skewX": 0,
+        "skewY": 0,
+        "transition": {
+          "delay": 1,
+          "duration": 0.45,
+          "ease": [
+            0.12,
+            0.23,
+            0.5,
+            1
+          ],
+          "type": "tween"
+        },
+        "x": 0,
+        "y": 0
+      },
+      "transformTemplate": "translateX(-50%) __Appear_Animation_Transform__"
+    },
+    "830bcf": {
+      "initial": {
+        "opacity": 0.001,
+        "rotate": 0,
+        "rotateX": 0,
+        "rotateY": 0,
+        "scale": 1,
+        "skewX": 0,
+        "skewY": 0,
+        "x": 207,
+        "y": 500
+      },
+      "animate": {
+        "opacity": 1,
+        "rotate": 0,
+        "rotateX": 0,
+        "rotateY": 0,
+        "scale": 0.5,
+        "skewX": 0,
+        "skewY": 0,
+        "transition": {
+          "delay": 1,
+          "duration": 0.45,
+          "ease": [
+            0.12,
+            0.23,
+            0.5,
+            1
+          ],
+          "type": "tween"
+        },
+        "x": 0,
+        "y": 0
+      },
+      "transformTemplate": "translateX(-50%) __Appear_Animation_Transform__"
+    }
+  },
+  "3uqxv": {
+    "default": {
+      "initial": {
+        "opacity": 0.001,
+        "rotate": 0,
+        "rotateX": 0,
+        "rotateY": 0,
+        "scale": 1,
+        "skewX": 0,
+        "skewY": 0,
+        "x": 207,
+        "y": 500
+      },
+      "animate": {
+        "opacity": 1,
+        "rotate": 0,
+        "rotateX": 0,
+        "rotateY": 0,
+        "scale": 1,
+        "skewX": 0,
+        "skewY": 0,
+        "transition": {
+          "delay": 1,
+          "duration": 0.45,
+          "ease": [
+            0.12,
+            0.23,
+            0.5,
+            1
+          ],
+          "type": "tween"
+        },
+        "x": 0,
+        "y": 0
+      },
+      "transformTemplate": "translateX(-50%) __Appear_Animation_Transform__"
+    },
+    "1h9c3fm": {
+      "initial": {
+        "opacity": 0.001,
+        "rotate": 0,
+        "rotateX": 0,
+        "rotateY": 0,
+        "scale": 1,
+        "skewX": 0,
+        "skewY": 0,
+        "x": 207,
+        "y": 500
+      },
+      "animate": {
+        "opacity": 1,
+        "rotate": 0,
+        "rotateX": 0,
+        "rotateY": 0,
+        "scale": 1,
+        "skewX": 0,
+        "skewY": 0,
+        "transition": {
+          "delay": 1,
+          "duration": 0.45,
+          "ease": [
+            0.12,
+            0.23,
+            0.5,
+            1
+          ],
+          "type": "tween"
+        },
+        "x": 0,
+        "y": 0
+      },
+      "transformTemplate": "translateX(-50%) __Appear_Animation_Transform__"
+    },
+    "830bcf": {
+      "initial": {
+        "opacity": 0.001,
+        "rotate": 0,
+        "rotateX": 0,
+        "rotateY": 0,
+        "scale": 1,
+        "skewX": 0,
+        "skewY": 0,
+        "x": 207,
+        "y": 500
+      },
+      "animate": {
+        "opacity": 1,
+        "rotate": 0,
+        "rotateX": 0,
+        "rotateY": 0,
+        "scale": 1,
+        "skewX": 0,
+        "skewY": 0,
+        "transition": {
+          "delay": 1,
+          "duration": 0.45,
+          "ease": [
+            0.12,
+            0.23,
+            0.5,
+            1
+          ],
+          "type": "tween"
+        },
+        "x": 0,
+        "y": 0
+      },
+      "transformTemplate": "translateX(-50%) __Appear_Animation_Transform__"
+    },
+    "1numcqo": {
+      "initial": {
+        "opacity": 0.001,
+        "rotate": 0,
+        "rotateX": 0,
+        "rotateY": 0,
+        "scale": 1,
+        "skewX": 0,
+        "skewY": 0,
+        "x": 207,
+        "y": 500
+      },
+      "animate": {
+        "opacity": 1,
+        "rotate": 0,
+        "rotateX": 0,
+        "rotateY": 0,
+        "scale": 0.8,
+        "skewX": 0,
+        "skewY": 0,
+        "transition": {
+          "delay": 1,
+          "duration": 0.45,
+          "ease": [
+            0.12,
+            0.23,
+            0.5,
+            1
+          ],
+          "type": "tween"
+        },
+        "x": 0,
+        "y": 0
+      },
+      "transformTemplate": "translateX(-50%) __Appear_Animation_Transform__"
+    }
+  },
+  "mn7ixw": {
+    "default": {
+      "initial": {
+        "opacity": 0.001,
+        "rotate": 0,
+        "rotateX": 0,
+        "rotateY": 0,
+        "scale": 1,
+        "skewX": 0,
+        "skewY": 0,
+        "x": -60,
+        "y": 750
+      },
+      "animate": {
+        "opacity": 1,
+        "rotate": 0,
+        "rotateX": 0,
+        "rotateY": 0,
+        "scale": 1,
+        "skewX": 0,
+        "skewY": 0,
+        "transition": {
+          "delay": 1,
+          "duration": 0.7,
+          "ease": [
+            0.12,
+            0.23,
+            0.5,
+            1
+          ],
+          "type": "tween"
+        },
+        "x": 0,
+        "y": 0
+      },
+      "transformTemplate": "translateX(-50%) __Appear_Animation_Transform__"
+    },
+    "1h9c3fm": {
+      "initial": {
+        "opacity": 0.001,
+        "rotate": 0,
+        "rotateX": 0,
+        "rotateY": 0,
+        "scale": 1,
+        "skewX": 0,
+        "skewY": 0,
+        "x": -60,
+        "y": 750
+      },
+      "animate": {
+        "opacity": 1,
+        "rotate": 0,
+        "rotateX": 0,
+        "rotateY": 0,
+        "scale": 1,
+        "skewX": 0,
+        "skewY": 0,
+        "transition": {
+          "delay": 1,
+          "duration": 0.7,
+          "ease": [
+            0.12,
+            0.23,
+            0.5,
+            1
+          ],
+          "type": "tween"
+        },
+        "x": 0,
+        "y": 0
+      },
+      "transformTemplate": "translateX(-50%) __Appear_Animation_Transform__"
+    },
+    "1numcqo": {
+      "initial": {
+        "opacity": 0.001,
+        "rotate": 0,
+        "rotateX": 0,
+        "rotateY": 0,
+        "scale": 1,
+        "skewX": 0,
+        "skewY": 0,
+        "x": -60,
+        "y": 750
+      },
+      "animate": {
+        "opacity": 1,
+        "rotate": 0,
+        "rotateX": 0,
+        "rotateY": 0,
+        "scale": 0.8,
+        "skewX": 0,
+        "skewY": 0,
+        "transition": {
+          "delay": 1,
+          "duration": 0.7,
+          "ease": [
+            0.12,
+            0.23,
+            0.5,
+            1
+          ],
+          "type": "tween"
+        },
+        "x": 0,
+        "y": 0
+      },
+      "transformTemplate": "translateX(-50%) __Appear_Animation_Transform__"
+    },
+    "830bcf": {
+      "initial": {
+        "opacity": 0.001,
+        "rotate": 0,
+        "rotateX": 0,
+        "rotateY": 0,
+        "scale": 1,
+        "skewX": 0,
+        "skewY": 0,
+        "x": -60,
+        "y": 750
+      },
+      "animate": {
+        "opacity": 1,
+        "rotate": 0,
+        "rotateX": 0,
+        "rotateY": 0,
+        "scale": 0.5,
+        "skewX": 0,
+        "skewY": 0,
+        "transition": {
+          "delay": 1,
+          "duration": 0.7,
+          "ease": [
+            0.12,
+            0.23,
+            0.5,
+            1
+          ],
+          "type": "tween"
+        },
+        "x": 0,
+        "y": 0
+      },
+      "transformTemplate": "translateX(-50%) __Appear_Animation_Transform__"
+    }
+  },
+  "6qtajq": {
+    "default": {
+      "initial": {
+        "opacity": 0.001,
+        "rotate": 0,
+        "rotateX": 0,
+        "rotateY": 0,
+        "scale": 1,
+        "skewX": 0,
+        "skewY": 0,
+        "x": 0,
+        "y": 500
+      },
+      "animate": {
+        "opacity": 1,
+        "rotate": 0,
+        "rotateX": 0,
+        "rotateY": 0,
+        "scale": 1,
+        "skewX": 0,
+        "skewY": 0,
+        "transition": {
+          "delay": 1,
+          "duration": 0.4,
+          "ease": [
+            0.12,
+            0.23,
+            0.5,
+            1
+          ],
+          "type": "tween"
+        },
+        "x": 0,
+        "y": 0
+      },
+      "transformTemplate": "translateX(-50%) __Appear_Animation_Transform__"
+    },
+    "1h9c3fm": {
+      "initial": {
+        "opacity": 0.001,
+        "rotate": 0,
+        "rotateX": 0,
+        "rotateY": 0,
+        "scale": 1,
+        "skewX": 0,
+        "skewY": 0,
+        "x": 0,
+        "y": 500
+      },
+      "animate": {
+        "opacity": 1,
+        "rotate": 0,
+        "rotateX": 0,
+        "rotateY": 0,
+        "scale": 1,
+        "skewX": 0,
+        "skewY": 0,
+        "transition": {
+          "delay": 1,
+          "duration": 0.4,
+          "ease": [
+            0.12,
+            0.23,
+            0.5,
+            1
+          ],
+          "type": "tween"
+        },
+        "x": 0,
+        "y": 0
+      },
+      "transformTemplate": "translateX(-50%) __Appear_Animation_Transform__"
+    },
+    "1numcqo": {
+      "initial": {
+        "opacity": 0.001,
+        "rotate": 0,
+        "rotateX": 0,
+        "rotateY": 0,
+        "scale": 1,
+        "skewX": 0,
+        "skewY": 0,
+        "x": 0,
+        "y": 500
+      },
+      "animate": {
+        "opacity": 1,
+        "rotate": 0,
+        "rotateX": 0,
+        "rotateY": 0,
+        "scale": 0.8,
+        "skewX": 0,
+        "skewY": 0,
+        "transition": {
+          "delay": 1,
+          "duration": 0.4,
+          "ease": [
+            0.12,
+            0.23,
+            0.5,
+            1
+          ],
+          "type": "tween"
+        },
+        "x": 0,
+        "y": 0
+      },
+      "transformTemplate": "translateX(-50%) __Appear_Animation_Transform__"
+    },
+    "830bcf": {
+      "initial": {
+        "opacity": 0.001,
+        "rotate": 0,
+        "rotateX": 0,
+        "rotateY": 0,
+        "scale": 1,
+        "skewX": 0,
+        "skewY": 0,
+        "x": 0,
+        "y": 500
+      },
+      "animate": {
+        "opacity": 1,
+        "rotate": 0,
+        "rotateX": 0,
+        "rotateY": 0,
+        "scale": 0.5,
+        "skewX": 0,
+        "skewY": 0,
+        "transition": {
+          "delay": 1,
+          "duration": 0.4,
+          "ease": [
+            0.12,
+            0.23,
+            0.5,
+            1
+          ],
+          "type": "tween"
+        },
+        "x": 0,
+        "y": 0
+      },
+      "transformTemplate": "translateX(-50%) __Appear_Animation_Transform__"
+    }
+  },
+  "13u79kg": {
+    "default": {
+      "initial": {
+        "opacity": 0.001,
+        "rotate": 0,
+        "rotateX": 0,
+        "rotateY": 0,
+        "scale": 1,
+        "skewX": 0,
+        "skewY": 0,
+        "x": 0,
+        "y": 500
+      },
+      "animate": {
+        "opacity": 1,
+        "rotate": 0,
+        "rotateX": 0,
+        "rotateY": 0,
+        "scale": 1,
+        "skewX": 0,
+        "skewY": 0,
+        "transition": {
+          "delay": 1,
+          "duration": 0.5,
+          "ease": [
+            0.12,
+            0.23,
+            0.5,
+            1
+          ],
+          "type": "tween"
+        },
+        "x": 0,
+        "y": 0
+      },
+      "transformTemplate": "translateX(-50%) __Appear_Animation_Transform__"
+    },
+    "1h9c3fm": {
+      "initial": {
+        "opacity": 0.001,
+        "rotate": 0,
+        "rotateX": 0,
+        "rotateY": 0,
+        "scale": 1,
+        "skewX": 0,
+        "skewY": 0,
+        "x": 0,
+        "y": 500
+      },
+      "animate": {
+        "opacity": 1,
+        "rotate": 0,
+        "rotateX": 0,
+        "rotateY": 0,
+        "scale": 1,
+        "skewX": 0,
+        "skewY": 0,
+        "transition": {
+          "delay": 1,
+          "duration": 0.5,
+          "ease": [
+            0.12,
+            0.23,
+            0.5,
+            1
+          ],
+          "type": "tween"
+        },
+        "x": 0,
+        "y": 0
+      },
+      "transformTemplate": "translateX(-50%) __Appear_Animation_Transform__"
+    },
+    "830bcf": {
+      "initial": {
+        "opacity": 0.001,
+        "rotate": 0,
+        "rotateX": 0,
+        "rotateY": 0,
+        "scale": 1,
+        "skewX": 0,
+        "skewY": 0,
+        "x": 0,
+        "y": 500
+      },
+      "animate": {
+        "opacity": 1,
+        "rotate": 0,
+        "rotateX": 0,
+        "rotateY": 0,
+        "scale": 1,
+        "skewX": 0,
+        "skewY": 0,
+        "transition": {
+          "delay": 1,
+          "duration": 0.5,
+          "ease": [
+            0.12,
+            0.23,
+            0.5,
+            1
+          ],
+          "type": "tween"
+        },
+        "x": 0,
+        "y": 0
+      },
+      "transformTemplate": "translateX(-50%) __Appear_Animation_Transform__"
+    },
+    "1numcqo": {
+      "initial": {
+        "opacity": 0.001,
+        "rotate": 0,
+        "rotateX": 0,
+        "rotateY": 0,
+        "scale": 1,
+        "skewX": 0,
+        "skewY": 0,
+        "x": 0,
+        "y": 500
+      },
+      "animate": {
+        "opacity": 1,
+        "rotate": 0,
+        "rotateX": 0,
+        "rotateY": 0,
+        "scale": 0.8,
+        "skewX": 0,
+        "skewY": 0,
+        "transition": {
+          "delay": 1,
+          "duration": 0.5,
+          "ease": [
+            0.12,
+            0.23,
+            0.5,
+            1
+          ],
+          "type": "tween"
+        },
+        "x": 0,
+        "y": 0
+      },
+      "transformTemplate": "translateX(-50%) __Appear_Animation_Transform__"
+    }
+  },
+  "16owtii": {
+    "default": {
+      "initial": {
+        "opacity": 0.001,
+        "rotate": 0,
+        "rotateX": 0,
+        "rotateY": 0,
+        "scale": 1,
+        "skewX": 0,
+        "skewY": 0,
+        "x": 166,
+        "y": 660
+      },
+      "animate": {
+        "opacity": 1,
+        "rotate": 0,
+        "rotateX": 0,
+        "rotateY": 0,
+        "scale": 1,
+        "skewX": 0,
+        "skewY": 0,
+        "transition": {
+          "delay": 1,
+          "duration": 0.7,
+          "ease": [
+            0.12,
+            0.23,
+            0.5,
+            1
+          ],
+          "type": "tween"
+        },
+        "x": 0,
+        "y": 0
+      },
+      "transformTemplate": "translateX(-50%) __Appear_Animation_Transform__"
+    },
+    "1h9c3fm": {
+      "initial": {
+        "opacity": 0.001,
+        "rotate": 0,
+        "rotateX": 0,
+        "rotateY": 0,
+        "scale": 1,
+        "skewX": 0,
+        "skewY": 0,
+        "x": 166,
+        "y": 660
+      },
+      "animate": {
+        "opacity": 1,
+        "rotate": 0,
+        "rotateX": 0,
+        "rotateY": 0,
+        "scale": 1,
+        "skewX": 0,
+        "skewY": 0,
+        "transition": {
+          "delay": 1,
+          "duration": 0.7,
+          "ease": [
+            0.12,
+            0.23,
+            0.5,
+            1
+          ],
+          "type": "tween"
+        },
+        "x": 0,
+        "y": 0
+      },
+      "transformTemplate": "translateX(-50%) __Appear_Animation_Transform__"
+    },
+    "830bcf": {
+      "initial": {
+        "opacity": 0.001,
+        "rotate": 0,
+        "rotateX": 0,
+        "rotateY": 0,
+        "scale": 1,
+        "skewX": 0,
+        "skewY": 0,
+        "x": 166,
+        "y": 660
+      },
+      "animate": {
+        "opacity": 1,
+        "rotate": 0,
+        "rotateX": 0,
+        "rotateY": 0,
+        "scale": 1,
+        "skewX": 0,
+        "skewY": 0,
+        "transition": {
+          "delay": 1,
+          "duration": 0.7,
+          "ease": [
+            0.12,
+            0.23,
+            0.5,
+            1
+          ],
+          "type": "tween"
+        },
+        "x": 0,
+        "y": 0
+      },
+      "transformTemplate": "translateX(-50%) __Appear_Animation_Transform__"
+    },
+    "1numcqo": {
+      "initial": {
+        "opacity": 0.001,
+        "rotate": 0,
+        "rotateX": 0,
+        "rotateY": 0,
+        "scale": 1,
+        "skewX": 0,
+        "skewY": 0,
+        "x": 166,
+        "y": 660
+      },
+      "animate": {
+        "opacity": 1,
+        "rotate": 0,
+        "rotateX": 0,
+        "rotateY": 0,
+        "scale": 0.8,
+        "skewX": 0,
+        "skewY": 0,
+        "transition": {
+          "delay": 1,
+          "duration": 0.7,
+          "ease": [
+            0.12,
+            0.23,
+            0.5,
+            1
+          ],
+          "type": "tween"
+        },
+        "x": 0,
+        "y": 0
+      },
+      "transformTemplate": "translateX(-50%) __Appear_Animation_Transform__"
+    }
+  },
+  "cbt7mq": {
+    "default": {
+      "initial": {
+        "opacity": 0.001,
+        "rotate": 0,
+        "rotateX": 0,
+        "rotateY": 0,
+        "scale": 1,
+        "skewX": 0,
+        "skewY": 0,
+        "x": -312,
+        "y": 500
+      },
+      "animate": {
+        "opacity": 1,
+        "rotate": 0,
+        "rotateX": 0,
+        "rotateY": 0,
+        "scale": 1,
+        "skewX": 0,
+        "skewY": 0,
+        "transition": {
+          "delay": 1,
+          "duration": 0.75,
+          "ease": [
+            0.12,
+            0.23,
+            0.5,
+            1
+          ],
+          "type": "tween"
+        },
+        "x": 0,
+        "y": 0
+      },
+      "transformTemplate": "translateX(-50%) __Appear_Animation_Transform__"
+    },
+    "1h9c3fm": {
+      "initial": {
+        "opacity": 0.001,
+        "rotate": 0,
+        "rotateX": 0,
+        "rotateY": 0,
+        "scale": 1,
+        "skewX": 0,
+        "skewY": 0,
+        "x": -312,
+        "y": 500
+      },
+      "animate": {
+        "opacity": 1,
+        "rotate": 0,
+        "rotateX": 0,
+        "rotateY": 0,
+        "scale": 1,
+        "skewX": 0,
+        "skewY": 0,
+        "transition": {
+          "delay": 1,
+          "duration": 0.75,
+          "ease": [
+            0.12,
+            0.23,
+            0.5,
+            1
+          ],
+          "type": "tween"
+        },
+        "x": 0,
+        "y": 0
+      },
+      "transformTemplate": "translateX(-50%) __Appear_Animation_Transform__"
+    },
+    "1numcqo": {
+      "initial": {
+        "opacity": 0.001,
+        "rotate": 0,
+        "rotateX": 0,
+        "rotateY": 0,
+        "scale": 1,
+        "skewX": 0,
+        "skewY": 0,
+        "x": -312,
+        "y": 500
+      },
+      "animate": {
+        "opacity": 1,
+        "rotate": 0,
+        "rotateX": 0,
+        "rotateY": 0,
+        "scale": 0.8,
+        "skewX": 0,
+        "skewY": 0,
+        "transition": {
+          "delay": 1,
+          "duration": 0.75,
+          "ease": [
+            0.12,
+            0.23,
+            0.5,
+            1
+          ],
+          "type": "tween"
+        },
+        "x": 0,
+        "y": 0
+      },
+      "transformTemplate": "translateX(-50%) __Appear_Animation_Transform__"
+    },
+    "830bcf": {
+      "initial": {
+        "opacity": 0.001,
+        "rotate": 0,
+        "rotateX": 0,
+        "rotateY": 0,
+        "scale": 1,
+        "skewX": 0,
+        "skewY": 0,
+        "x": -312,
+        "y": 500
+      },
+      "animate": {
+        "opacity": 1,
+        "rotate": 0,
+        "rotateX": 0,
+        "rotateY": 0,
+        "scale": 0.5,
+        "skewX": 0,
+        "skewY": 0,
+        "transition": {
+          "delay": 1,
+          "duration": 0.75,
+          "ease": [
+            0.12,
+            0.23,
+            0.5,
+            1
+          ],
+          "type": "tween"
+        },
+        "x": 0,
+        "y": 0
+      },
+      "transformTemplate": "translateX(-50%) __Appear_Animation_Transform__"
+    }
+  },
+  "61eapt": {
+    "default": {
+      "initial": {
+        "opacity": 0.001,
+        "rotate": 0,
+        "rotateX": 0,
+        "rotateY": 0,
+        "scale": 1,
+        "skewX": 0,
+        "skewY": 0,
+        "x": 0,
+        "y": 500
+      },
+      "animate": {
+        "opacity": 1,
+        "rotate": 0,
+        "rotateX": 0,
+        "rotateY": 0,
+        "scale": 1,
+        "skewX": 0,
+        "skewY": 0,
+        "transition": {
+          "delay": 1,
+          "duration": 0.5,
+          "ease": [
+            0.12,
+            0.23,
+            0.5,
+            1
+          ],
+          "type": "tween"
+        },
+        "x": 0,
+        "y": 0
+      },
+      "transformTemplate": "translateX(-50%) __Appear_Animation_Transform__"
+    },
+    "1h9c3fm": {
+      "initial": {
+        "opacity": 0.001,
+        "rotate": 0,
+        "rotateX": 0,
+        "rotateY": 0,
+        "scale": 1,
+        "skewX": 0,
+        "skewY": 0,
+        "x": 0,
+        "y": 500
+      },
+      "animate": {
+        "opacity": 1,
+        "rotate": 0,
+        "rotateX": 0,
+        "rotateY": 0,
+        "scale": 1,
+        "skewX": 0,
+        "skewY": 0,
+        "transition": {
+          "delay": 1,
+          "duration": 0.5,
+          "ease": [
+            0.12,
+            0.23,
+            0.5,
+            1
+          ],
+          "type": "tween"
+        },
+        "x": 0,
+        "y": 0
+      },
+      "transformTemplate": "translateX(-50%) __Appear_Animation_Transform__"
+    },
+    "1numcqo": {
+      "initial": {
+        "opacity": 0.001,
+        "rotate": 0,
+        "rotateX": 0,
+        "rotateY": 0,
+        "scale": 1,
+        "skewX": 0,
+        "skewY": 0,
+        "x": 0,
+        "y": 500
+      },
+      "animate": {
+        "opacity": 1,
+        "rotate": 0,
+        "rotateX": 0,
+        "rotateY": 0,
+        "scale": 0.8,
+        "skewX": 0,
+        "skewY": 0,
+        "transition": {
+          "delay": 1,
+          "duration": 0.5,
+          "ease": [
+            0.12,
+            0.23,
+            0.5,
+            1
+          ],
+          "type": "tween"
+        },
+        "x": 0,
+        "y": 0
+      },
+      "transformTemplate": "translateX(-50%) __Appear_Animation_Transform__"
+    },
+    "830bcf": {
+      "initial": {
+        "opacity": 0.001,
+        "rotate": 0,
+        "rotateX": 0,
+        "rotateY": 0,
+        "scale": 1,
+        "skewX": 0,
+        "skewY": 0,
+        "x": 0,
+        "y": 500
+      },
+      "animate": {
+        "opacity": 1,
+        "rotate": 0,
+        "rotateX": 0,
+        "rotateY": 0,
+        "scale": 0.5,
+        "skewX": 0,
+        "skewY": 0,
+        "transition": {
+          "delay": 1,
+          "duration": 0.5,
+          "ease": [
+            0.12,
+            0.23,
+            0.5,
+            1
+          ],
+          "type": "tween"
+        },
+        "x": 0,
+        "y": 0
+      },
+      "transformTemplate": "translateX(-50%) __Appear_Animation_Transform__"
+    }
+  },
+  "1nc3d8u": {
+    "default": null,
+    "hbhdz": null,
+    "9fji09": {
+      "initial": {
+        "opacity": 0.001,
+        "rotate": 0,
+        "rotateX": 0,
+        "rotateY": 0,
+        "scale": 1,
+        "skewX": 0,
+        "skewY": 0,
+        "x": 0,
+        "y": 0
+      },
+      "animate": {
+        "opacity": 1,
+        "rotate": 0,
+        "rotateX": 0,
+        "rotateY": 0,
+        "scale": 1,
+        "skewX": 0,
+        "skewY": 0,
+        "transition": {
+          "bounce": 0.2,
+          "delay": 0,
+          "duration": 0.4,
+          "type": "spring"
+        },
+        "x": 0,
+        "y": 0
+      }
+    }
+  },
+  "kar6l8": {
+    "default": {
+      "initial": {
+        "opacity": 0.001,
+        "rotate": 0,
+        "rotateX": 0,
+        "rotateY": 0,
+        "scale": 1,
+        "skewX": 0,
+        "skewY": 0,
+        "x": 0,
+        "y": 0
+      },
+      "animate": {
+        "opacity": 1,
+        "rotate": 0,
+        "rotateX": 0,
+        "rotateY": 0,
+        "scale": 1,
+        "skewX": 0,
+        "skewY": 0,
+        "transition": {
+          "bounce": 0,
+          "delay": 1.2,
+          "duration": 1.6,
+          "type": "spring"
+        },
+        "x": 0,
+        "y": 0
+      }
+    }
+  }
+}

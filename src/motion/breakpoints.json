@@ -1,0 +1,58 @@
+{
+  "home": [
+    {
+      "hash": "72rtr7",
+      "mediaQuery": "(min-width: 1680px)"
+    },
+    {
+      "hash": "1h9c3fm",
+      "mediaQuery": "(min-width: 1200px) and (max-width: 1679.98px)"
+    },
+    {
+      "hash": "1numcqo",
+      "mediaQuery": "(min-width: 810px) and (max-width: 1199.98px)"
+    },
+    {
+      "hash": "830bcf",
+      "mediaQuery": "(max-width: 809.98px)"
+    },
+    {
+      "hash": "9fji09",
+      "mediaQuery": "(max-width: 809.98px)"
+    },
+    {
+      "hash": "hbhdz",
+      "mediaQuery": "(min-width: 810px) and (max-width: 1199.98px)"
+    },
+    {
+      "hash": "j8g9jp",
+      "mediaQuery": "(min-width: 1200px)"
+    }
+  ],
+  "404": [
+    {
+      "hash": "1jx5qy4",
+      "mediaQuery": "(min-width: 1200px)"
+    },
+    {
+      "hash": "n1jsi5",
+      "mediaQuery": "(min-width: 810px) and (max-width: 1199.98px)"
+    },
+    {
+      "hash": "1uxl6h8",
+      "mediaQuery": "(max-width: 809.98px)"
+    },
+    {
+      "hash": "9fji09",
+      "mediaQuery": "(max-width: 809.98px)"
+    },
+    {
+      "hash": "hbhdz",
+      "mediaQuery": "(min-width: 810px) and (max-width: 1199.98px)"
+    },
+    {
+      "hash": "j8g9jp",
+      "mediaQuery": "(min-width: 1200px)"
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "observedColors": {
+    "ink-brown": "#331b03",
+    "orange": "#f57e00",
+    "warm-muted": "#a38f7b",
+    "yellow": "#ffd324",
+    "body-brown": "#50473f",
+    "peach": "#fce6d4",
+    "cream": "#fff5f0",
+    "paper": "#fff",
+    "clock-surface": "#f5f1ed",
+    "stone": "#b5b1ae"
+  },
+  "originalTokenMap": {
+    "--token-7729c3e9-5b27-4ab7-a32d-16d3c885c719": {
+      "value": "#331b03",
+      "alias": "--color-ink-brown"
+    },
+    "--token-25ad5c23-6eaf-43cf-976f-2bc814ee0b1f": {
+      "value": "#f57e00",
+      "alias": "--color-orange"
+    },
+    "--token-a6df3ba0-360c-4319-9f95-9bd4141b2553": {
+      "value": "#a38f7b",
+      "alias": "--color-warm-muted"
+    },
+    "--token-0249355f-6394-4179-8a7d-31bccd52ab5d": {
+      "value": "#ffd324",
+      "alias": "--color-yellow"
+    },
+    "--token-f752d237-2cad-45dd-8dac-aecb14ed2bbe": {
+      "value": "#50473f",
+      "alias": "--color-body-brown"
+    },
+    "--token-a0729ba7-72d9-4c0b-aa8d-f955ed7ddddf": {
+      "value": "#fce6d4",
+      "alias": "--color-peach"
+    },
+    "--token-6418776e-ad07-4f80-9362-e55590aad95e": {
+      "value": "#fff5f0",
+      "alias": "--color-cream"
+    },
+    "--token-4652cd68-186b-43de-b380-95b0c45656a3": {
+      "value": "#fff",
+      "alias": "--color-paper"
+    },
+    "--token-becea183-8eb9-4504-a8a1-482108af648a": {
+      "value": "#fff",
+      "alias": "--color-paper"
+    },
+    "--token-23194dbf-8bb6-4014-8526-a2e5d2da5f62": {
+      "value": "#f5f1ed",
+      "alias": "--color-clock-surface"
+    },
+    "--token-57175451-cc84-49c3-88ea-752b1fcac4dc": {
+      "value": "#b5b1ae",
+      "alias": "--color-stone"
+    }
+  },
+  "observedFontPresets": [
+    [
+      "\"Playpen Sans\",sans-serif",
+      924
+    ],
+    [
+      "\"Caveat\",sans-serif",
+      314
+    ],
+    [
+      "Inter,Inter Placeholder,sans-serif",
+      80
+    ],
+    [
+      "\"Playpen Sans Variable\",sans-serif",
+      3
+    ]
+  ],
+  "responsiveBreakpoints": {
+    "wide": 1680,
+    "desktop": 1200,
+    "tablet": 810,
+    "phone": 0
+  }
+}

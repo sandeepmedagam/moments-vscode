@@ -1,0 +1,12 @@
+{
+  "framework": null,
+  "installCommand": "npm ci",
+  "buildCommand": "npm run check",
+  "outputDirectory": "dist",
+  "functions": {
+    "api/site.js": { "includeFiles": "private-build/**" }
+  },
+  "rewrites": [
+    { "source": "/(.*)", "destination": "/api/site?file=$1" }
+  ]
+}

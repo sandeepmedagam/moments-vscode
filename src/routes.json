@@ -1,0 +1,28 @@
+[
+  {
+    "path": "/",
+    "id": "home",
+    "title": "Lisa Moments",
+    "description": "A warm, interactive table filled with your photos, handwritten notes, and custom objects. Add background music and relive your favorite moments in a uniquely personal way. Capture, arrange, and relive your favorite moments together. ",
+    "sections": [
+      "pages/home/sections/01-bg-texture-table.jsx",
+      "pages/home/sections/02-body.jsx",
+      "pages/home/sections/03-ssr-variant.jsx",
+      "pages/home/sections/04-ssr-variant.jsx",
+      "pages/home/sections/05-ssr-variant.jsx",
+      "pages/home/sections/06-ssr-variant.jsx",
+      "pages/home/sections/07-ssr-variant.jsx"
+    ],
+    "appears": 16
+  },
+  {
+    "path": "/404",
+    "id": "404",
+    "title": "Page Not Found - Lisa Moments",
+    "description": "Looks like this page has wandered off.",
+    "sections": [
+      "pages/404/sections/01-hero-section.jsx"
+    ],
+    "appears": 5
+  }
+]

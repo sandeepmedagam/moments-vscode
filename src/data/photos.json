@@ -1,0 +1,86 @@
+{
+  "1": {
+    "src": "/assets/images/memory-01.jpeg",
+    "width": 720,
+    "height": 1280,
+    "alt": "A couple standing together outdoors",
+    "position": "50% 56%"
+  },
+  "2": {
+    "src": "/assets/images/memory-02.jpeg",
+    "width": 960,
+    "height": 1280,
+    "alt": "A restaurant table beneath pendant lights",
+    "position": "center"
+  },
+  "3": {
+    "src": "/assets/images/memory-03.jpeg",
+    "width": 960,
+    "height": 1280,
+    "alt": "Keepsakes arranged on a red mat",
+    "position": "center"
+  },
+  "4": {
+    "src": "/assets/images/memory-04.jpeg",
+    "width": 720,
+    "height": 1280,
+    "alt": "A woman holding a sunflower beside her face",
+    "position": "50% 60%"
+  },
+  "5": {
+    "src": "/assets/images/memory-05.jpeg",
+    "width": 1071,
+    "height": 1600,
+    "alt": "A collage of moments together",
+    "position": "center"
+  },
+  "6": {
+    "src": "/assets/images/memory-06.jpeg",
+    "width": 1280,
+    "height": 720,
+    "alt": "A meal with flatbread and small bowls",
+    "position": "center"
+  },
+  "7": {
+    "src": "/assets/images/memory-07.jpeg",
+    "width": 720,
+    "height": 1280,
+    "alt": "A candlelit table under blue lights",
+    "position": "center"
+  },
+  "8": {
+    "src": "/assets/images/memory-08.jpeg",
+    "width": 720,
+    "height": 1280,
+    "alt": "The two of us on a metro security camera screen at 3:07 PM",
+    "position": "center"
+  },
+  "9": {
+    "src": "/assets/images/memory-09.jpeg",
+    "width": 720,
+    "height": 1280,
+    "alt": "Two cups on a round tray",
+    "position": "center"
+  },
+  "10": {
+    "src": "/assets/images/memory-10.jpeg",
+    "width": 1280,
+    "height": 960,
+    "alt": "A couple taking a selfie together while having ramen",
+    "position": "center"
+  },
+  "11": {
+    "src": "/assets/images/memory-11.jpeg",
+    "width": 1200,
+    "height": 1600,
+    "alt": "Homegrown red cherries in a backyard",
+    "position": "center"
+  },
+  "12": {
+    "src": "/assets/images/memory-12.jpeg",
+    "width": 720,
+    "height": 1280,
+    "alt": "A sun-dried tomato pizza on a restaurant table",
+    "position": "50% 58%"
+  }
+}

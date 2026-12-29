@@ -1,0 +1,10 @@
+.vscode/
+docs/
+parity-results/
+dist/
+node_modules/
+.render-*.mjs
+.build-*/
+
+.env*
+private-build/

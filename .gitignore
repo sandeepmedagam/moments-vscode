@@ -1,0 +1,10 @@
+node_modules/
+dist/
+parity-results/
+.DS_Store
+.vercel/
+.render-*.mjs
+.build-*/
+
+.env*
+private-build/
