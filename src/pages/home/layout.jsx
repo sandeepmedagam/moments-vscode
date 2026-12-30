@@ -60,7 +60,7 @@ export default function Page() {
           <FooterProp
             kind="magnet"
             name="Fridge magnet"
-            image="/assets/images/RruetmBnNJoKIS2BCKCYxEwG4E.png"
+            image="/assets/images/a3e035cd-9808-48e9-80d9-4b27a8a60eaf.png"
           />
           <FooterProp
             kind="bracelet"

@@ -58,7 +58,7 @@ footer .footer-prop {
 }
 .footer-prop--magnet {
   width: clamp(180px, 18vw, 255px);
-  aspect-ratio: .735686;
+  aspect-ratio: 1073 / 1465;
   top: clamp(-325px, -22vw, -180px);
   left: 7%;
   --tilt: 17deg;
