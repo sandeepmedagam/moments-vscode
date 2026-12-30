@@ -135,7 +135,7 @@ try {
         );
         assert.equal(
           await page.locator("[data-card]:visible").count(),
-          width === 390 ? 6 : 12,
+          width === 390 ? 7 : 12,
         );
         const card = page.locator("[data-card]:visible").first();
         if (width === 1440)
@@ -187,6 +187,14 @@ try {
         assert.equal(await card.getAttribute("aria-expanded"), "false");
         await card.locator('[data-component="Img"]').dispatchEvent("click");
         assert.equal(await card.getAttribute("aria-expanded"), "true");
+        const second = page.locator("[data-card]:visible").nth(1);
+        await second.locator('[data-component="Img"]').dispatchEvent("click");
+        assert.equal(await card.getAttribute("aria-expanded"), "false");
+        assert.equal(await second.getAttribute("data-flipped"), "true");
+        assert.equal(await page.locator('[data-flipped="true"]').count(), 1);
+        await card.press("Enter");
+        assert.equal(await second.getAttribute("aria-expanded"), "false");
+        assert.equal(await card.getAttribute("data-flipped"), "true");
         await card.press("Space");
         assert.equal(await card.getAttribute("data-flipped"), "false");
         for (const [type, x] of [

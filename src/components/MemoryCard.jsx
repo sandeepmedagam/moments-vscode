@@ -1,11 +1,21 @@
-import { useLayoutEffect, useRef, useState } from "react";
+import { createContext, useContext, useId, useLayoutEffect, useRef, useState } from "react";
 import { config } from "../js/config.js";
 import { drag, playFlipSound, raise, spring, wasDragged } from "../js/main.js";
+
+const ActiveCard = createContext(null);
+
+export function CardTable({ children }) {
+  const selection = useState(null);
+  return <ActiveCard.Provider value={selection}>{children}</ActiveCard.Provider>;
+}
 
 export default function MemoryCard({ children, className, ...props }) {
   const ref = useRef(null);
   const hover = useRef(false);
-  const [flipped, setFlipped] = useState(false);
+  const id = useId();
+  const [activeId, setActiveId] = useContext(ActiveCard);
+  const flipped = activeId === id;
+  const previousFlip = useRef(flipped);
   const right = props["data-component"].includes("Right");
   const settings = config.card;
   const initial = right ? settings.defaultRight : settings.defaultLeft;
@@ -49,14 +59,18 @@ export default function MemoryCard({ children, className, ...props }) {
         scale +
         ")";
   }
+  useLayoutEffect(() => {
+    if (previousFlip.current === flipped) return;
+    previousFlip.current = flipped;
+    animate(flipped, settings.duration);
+  }, [flipped]);
   function flip(event) {
     event.preventDefault();
     event.stopPropagation();
     if (wasDragged(ref.current)) return;
     raise(ref.current);
     playFlipSound();
-    setFlipped(!flipped);
-    animate(!flipped, settings.duration);
+    setActiveId((current) => current === id ? null : id);
   }
   function onHover(active) {
     hover.current = active;

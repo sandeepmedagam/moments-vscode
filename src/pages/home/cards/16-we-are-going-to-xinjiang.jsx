@@ -118,7 +118,7 @@ export default function Part16WeAreGoingToXinjiang() {
                       data-styles-preset={"LB6HVf_Hh"}
                       style={{ "--love-text-alignment": "left" }}
                     >
-                      {"The Pizza That Made Us Laugh"}
+                      {"A Slice of Us"}
                     </h2>
                   </div>
                   {"\n        "}
@@ -216,7 +216,7 @@ export default function Part16WeAreGoingToXinjiang() {
                         className={"love-text love-styles-preset-162xxsw"}
                         data-styles-preset={"lBMQ8oeVU"}
                       >
-                        {"The Pizza That Made Us Laugh"}
+                        {"A Slice of Us"}
                       </h2>
                     </div>
                     {"\n        "}
@@ -243,7 +243,7 @@ export default function Part16WeAreGoingToXinjiang() {
                           "var(--extracted-1of0zx5, var(--token-f752d237-2cad-45dd-8dac-aecb14ed2bbe, rgb(85, 79, 74)))",
                       }}
                     >
-                      {"A cold, dry sun-dried tomato pizza at a Church Street bakery wasn't for us, but it gave us a good laugh."}
+                      {"One bite of that cold pizza on Church Street, one look at you, and I knew. Lisa, even in silence, we speak the same language. ❤️"}
                     </h2>
                   </div>
                   <CardInscription />

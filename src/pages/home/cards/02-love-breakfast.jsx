@@ -120,7 +120,7 @@ export default function Part02LoveBreakfast() {
                       data-styles-preset={"LB6HVf_Hh"}
                       style={{ "--love-text-alignment": "left" }}
                     >
-                      {"Laughs at Punjab Dhaba"}
+                      {"Our Little Dhaba Disaster"}
                     </h2>
                   </div>
                   {"\n        "}
@@ -218,7 +218,7 @@ export default function Part02LoveBreakfast() {
                         className={"love-text love-styles-preset-162xxsw"}
                         data-styles-preset={"lBMQ8oeVU"}
                       >
-                        {"Laughs at Punjab Dhaba"}
+                        {"Our Little Dhaba Disaster"}
                       </h2>
                     </div>
                     {"\n        "}
@@ -246,7 +246,7 @@ export default function Part02LoveBreakfast() {
                       }}
                     >
                       {
-                        "Lisa, I’m still not sure what we’d order again at Punjab Dhaba in Bengaluru. But I’d happily sit across from you and laugh through that whole meal again."
+                        "Lisa, we laughed through every bite at Punjab Dhaba. With you beside me, even the sour moments feel worth experiencing. ❤️"
                       }
                     </h2>
                   </div>

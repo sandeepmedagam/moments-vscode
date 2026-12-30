@@ -1,3 +1,4 @@
+import { CardTable } from "../../../components/MemoryCard.jsx";
 import Part01HeartInFlight from "../cards/01-heart-in-flight.jsx";
 import Part02LoveBreakfast from "../cards/02-love-breakfast.jsx";
 import Part03YunnanTempleBlessingCard from "../cards/03-yunnan-temple-blessing-card.jsx";
@@ -19,7 +20,7 @@ import Part18YesDayAtUniversal from "../cards/18-yes-day-at-universal.jsx";
 import Part19YesDayAtUniversal from "../cards/19-yes-day-at-universal.jsx";
 export default function Part02Body() {
   return (
-    <>
+    <CardTable>
       <div className={"love-1ndsh8l"} data-component={"Body"}>
         {"\n  "}
         <header className={"love-sij1ka"} data-component={"Hero Section"}>
@@ -231,7 +232,7 @@ export default function Part02Body() {
           <div className={"ssr-variant"}>
             {"\n      "}
             <li
-              className={"love-1brautx hidden-830bcf"}
+              className={"love-1brautx"}
               data-motion-id={"1brautx"}
               style={{ opacity: "1", transform: "translateX(-50%)" }}
               data-appear-fallback-transform={"translateX(-50%)"}
@@ -737,6 +738,6 @@ export default function Part02Body() {
         </ul>
         {"\n"}
       </div>
-    </>
+    </CardTable>
   );
 }
