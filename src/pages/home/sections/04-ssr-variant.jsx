@@ -33,10 +33,10 @@ export default function Part04SsrVariant() {
             {"\n      "}
             <img
               decoding={"async"}
-              width={"834"}
-              height={"648"}
-              src={"/assets/images/sRuPWcJiF5bGkvD1Unddm9Ow9Vw.png"}
-              alt={"PS5 Control Blue"}
+              width={"1127"}
+              height={"1396"}
+              src={"/assets/images/a4c5f1f9-6916-4e36-8f3b-c9833c18e9d5.png"}
+              alt={"Top-right decoration"}
               style={{
                 display: "block",
                 width: "100%",
@@ -44,7 +44,7 @@ export default function Part04SsrVariant() {
                 borderRadius: "inherit",
                 cornerShape: "inherit",
                 objectPosition: "center",
-                objectFit: "cover",
+                objectFit: "contain",
               }}
             />
             {"\n    "}

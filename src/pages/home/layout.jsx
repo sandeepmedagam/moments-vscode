@@ -65,7 +65,7 @@ export default function Page() {
           <FooterProp
             kind="bracelet"
             name="bracelet"
-            image="/assets/images/g9dXauRrsnqwIHcLrsWh48TalI.png"
+            image="/assets/images/38eca62f-47ca-4390-a0bf-01a5c9ac6bf4.png"
           />
           <form method="post" action="/logout" className="lock-site">
             <button type="submit">Lock scrapbook</button>

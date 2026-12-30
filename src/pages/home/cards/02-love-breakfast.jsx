@@ -120,7 +120,7 @@ export default function Part02LoveBreakfast() {
                       data-styles-preset={"LB6HVf_Hh"}
                       style={{ "--love-text-alignment": "left" }}
                     >
-                      {"Our Little Dhaba Disaster"}
+                      {"Favorite Olive Toofan"}
                     </h2>
                   </div>
                   {"\n        "}
@@ -146,7 +146,7 @@ export default function Part02LoveBreakfast() {
                             "var(--extracted-1of0zx5, var(--token-a6df3ba0-360c-4319-9f95-9bd4141b2553, rgb(163, 143, 123)))",
                         }}
                       >
-                        {"Apr 13, 2026"}
+                        {"∞"}
                       </h2>
                     </div>
                     {"\n          "}
@@ -200,7 +200,7 @@ export default function Part02LoveBreakfast() {
                             "var(--extracted-1of0zx5, var(--token-a6df3ba0-360c-4319-9f95-9bd4141b2553, rgb(163, 140, 122)))",
                         }}
                       >
-                        {"Apr 13, 2026"}
+                        {"∞"}
                       </h2>
                     </div>
                     {"\n          "}
@@ -218,7 +218,7 @@ export default function Part02LoveBreakfast() {
                         className={"love-text love-styles-preset-162xxsw"}
                         data-styles-preset={"lBMQ8oeVU"}
                       >
-                        {"Our Little Dhaba Disaster"}
+                        {"Favorite Olive Toofan"}
                       </h2>
                     </div>
                     {"\n        "}
@@ -246,7 +246,7 @@ export default function Part02LoveBreakfast() {
                       }}
                     >
                       {
-                        "Lisa, we laughed through every bite at Punjab Dhaba. With you beside me, even the sour moments feel worth experiencing. ❤️"
+                        "Lisa, your cooking is my favorite. When we eat out, though, my happiest place is beside you at Olive Street Food in BTM, sharing our usual Toofan. ❤️"
                       }
                     </h2>
                   </div>
