@@ -6,6 +6,7 @@ export default function Part03SsrVariant() {
         <div
           className={"love-162b9o3"}
           data-component={"PS White"}
+          aria-describedby="attha-greeting"
           draggable={"false"}
           tabIndex={"0"}
           style={{
@@ -33,10 +34,10 @@ export default function Part03SsrVariant() {
             {"\n      "}
             <img
               decoding={"async"}
-              width={"834"}
-              height={"648"}
-              src={"/assets/images/1J4Zmx1hymJsygMHoUUaCkJNwcM.png"}
-              alt={"PS5 Control White"}
+              width={"1105"}
+              height={"1433"}
+              src={"/assets/images/hi-attha.gif"}
+              alt={"Animated greeting for Attha"}
               style={{
                 display: "block",
                 width: "100%",
@@ -44,11 +45,12 @@ export default function Part03SsrVariant() {
                 borderRadius: "inherit",
                 cornerShape: "inherit",
                 objectPosition: "center",
-                objectFit: "cover",
+                objectFit: "contain",
               }}
             />
             {"\n    "}
           </div>
+          <span id="attha-greeting" lang="te" className="drawing-hint footer-note">హాయ్, అత్తా, అత్తా!</span>
           {"\n  "}
         </div>
         {"\n"}

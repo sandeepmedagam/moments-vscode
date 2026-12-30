@@ -224,3 +224,38 @@ html:has(.story-reader[open]) { overflow: hidden; }
   stroke-linecap: round;
   stroke-linejoin: round;
 }
+
+[data-component="PS White"] .drawing-hint {
+  z-index: 4;
+  left: 50%;
+  right: auto;
+  bottom: calc(100% + 12px);
+  transform: translateX(-50%) rotate(19deg);
+}
+[data-component="PS White"]:is(:hover, :focus-visible, :active) .drawing-hint {
+  opacity: 1;
+}
+@media (hover: none) {
+  [data-component="PS White"] .drawing-hint { opacity: 1; }
+}
+
+.love-BZPvJ [data-component="PS White"] {
+  scale: .55;
+  transform-origin: center;
+}
+.love-BZPvJ .couple-drawing {
+  z-index: 3;
+}
+@media (min-width: 810px) and (max-width: 1199.98px) {
+  .love-BZPvJ .couple-drawing { margin-top: 14px; }
+}
+@media (max-width: 809.98px) {
+  .love-BZPvJ .couple-drawing { margin-top: 160px; }
+}
+@media (min-width: 810px) {
+  .couple-drawing .drawing-hint {
+    left: 95%;
+    bottom: 55%;
+    transform: none;
+  }
+}
