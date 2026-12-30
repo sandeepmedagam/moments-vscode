@@ -72,10 +72,10 @@ try {
   await gate.goto(url);
   assert.equal(await gate.locator("img, [data-card], script").count(), 0);
   await gate.fill("#code", "incorrect");
-  await gate.getByRole("button", { name: "Open scrapbook" }).click();
+  await gate.getByRole("button", { name: "Open Lisa Moments" }).click();
   await gate.getByRole("alert").waitFor();
   await gate.fill("#code", passcode);
-  await gate.getByRole("button", { name: "Open scrapbook" }).click();
+  await gate.getByRole("button", { name: "Open Lisa Moments" }).click();
   await gate.locator("[data-card]").first().waitFor({ state: "attached" });
   const storageState = await gate.context().storageState();
   assert(

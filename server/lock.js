@@ -2,7 +2,7 @@ export function lockPage(message = "") {
   return `<!doctype html>
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Private scrapbook</title>
+<title>Lisa Moments</title>
 <style>
 *{box-sizing:border-box}
 body{margin:0;min-height:100svh;display:grid;place-items:center;background-color:#f7ebda;background-image:repeating-linear-gradient(91deg,#b9936210 0,transparent 2px,transparent 9px),radial-gradient(ellipse at 50% 32%,#fff9ee,transparent 75%);color:#402719;font:16px system-ui,sans-serif;padding:24px}
@@ -18,11 +18,11 @@ button:hover{background:#6d381c}
 p{font-size:14px;color:#9b3214;margin:0 0 16px}
 </style></head><body><main>
 <svg aria-hidden="true" width="56" viewBox="0 0 60 52"><path d="M31 47C16 35 2 26 5 13C9 0 24 5 29 17C34 3 52 1 55 14Q58 27 31 47Z" fill="#ffb445" stroke="#582c10" stroke-width="3" stroke-linejoin="round"/><path d="M12 18Q11 11 17 12" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/></svg>
-<h1>Private scrapbook</h1>
+<h1>Lisa Moments</h1>
 <form method="post" action="/unlock">
 <label for="code">Enter the passcode</label>
 <input type="password" autocomplete="current-password" name="passcode" id="code" maxlength="128" required autofocus>
 ${message ? '<p role="alert">' + message + "</p>" : ""}
-<button type="submit">Open scrapbook</button>
+<button type="submit">Open Lisa Moments</button>
 </form></main></body></html>`;
 }
