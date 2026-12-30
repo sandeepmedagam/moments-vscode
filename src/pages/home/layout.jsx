@@ -60,11 +60,13 @@ export default function Page() {
           <FooterProp
             kind="magnet"
             name="Fridge magnet"
+            note="I’ll always use this sticker to irritate her."
             image="/assets/images/a3e035cd-9808-48e9-80d9-4b27a8a60eaf.png"
           />
           <FooterProp
             kind="bracelet"
-            name="bracelet"
+            name="Lisa’s Homemade Sourdough Pizza"
+            note="Lisa made this whole sourdough pizza from scratch, with love."
             image="/assets/images/38eca62f-47ca-4390-a0bf-01a5c9ac6bf4.png"
           />
           <form method="post" action="/logout" className="lock-site">

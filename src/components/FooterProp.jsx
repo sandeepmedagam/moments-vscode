@@ -1,7 +1,7 @@
 import { useRef } from "react";
 import { raise } from "../js/main.js";
 
-export default function FooterProp({ name, image, kind }) {
+export default function FooterProp({ name, image, kind, note }) {
   const active = useRef(null);
   const offset = useRef({ x: 0, y: 0 });
 
@@ -54,6 +54,7 @@ export default function FooterProp({ name, image, kind }) {
     <div
       className={`footer-prop footer-prop--${kind}`}
       data-component={name}
+      tabIndex={note ? 0 : undefined}
       onPointerDown={start}
       onPointerMove={move}
       onPointerLeave={(event) => {
@@ -65,6 +66,16 @@ export default function FooterProp({ name, image, kind }) {
       onDragStart={(event) => event.preventDefault()}
     >
       <img src={image} alt={name} draggable={false} decoding="async" />
+      {note && (
+        <span className="footer-note">
+          {note}{" "}
+          {kind === "magnet" ? (
+            <svg className="sticker-arrow" viewBox="0 0 56 40" aria-hidden="true">
+              <path d="M49 3C24 1 20 20 30 19C40 18 28 7 19 17Q12 22 9 35M6 24L9 35L20 30" />
+            </svg>
+          ) : <span aria-hidden="true">♡</span>}
+        </span>
+      )}
     </div>
   );
 }

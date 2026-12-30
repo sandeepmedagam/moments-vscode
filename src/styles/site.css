@@ -184,3 +184,43 @@ html:has(.story-reader[open]) { overflow: hidden; }
 @media (max-width: 809.98px) {
   .couple-drawing .drawing-hint { left: auto; right: 20%; transform: none; }
 }
+
+.footer-note {
+  position: absolute;
+  right: 0;
+  bottom: 100%;
+  width: max-content;
+  max-width: min(210px, 53vw);
+  padding: 8px 12px;
+  border: 2px solid #674128;
+  border-radius: 18px 14px 5px 20px;
+  background: #fff6df;
+  color: #50311e;
+  font: 700 20px/1.1 Caveat, cursive;
+  text-align: center;
+  transform: rotate(-3deg);
+  opacity: 0;
+  pointer-events: none;
+}
+.footer-note span { color: #ae4037; }
+.footer-prop:hover .footer-note,
+.footer-prop:focus-visible .footer-note,
+.footer-prop[data-local-dragging] .footer-note { opacity: 1; }
+
+.footer-prop--magnet .footer-note {
+  left: 12%;
+  right: auto;
+  bottom: calc(100% + 14px);
+  transform: rotate(-17deg);
+}
+.sticker-arrow {
+  position: absolute;
+  top: 95%;
+  left: 8%;
+  width: 48px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2.5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}

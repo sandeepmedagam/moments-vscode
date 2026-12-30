@@ -32,7 +32,7 @@ export async function checkTableProps(browser, url, storageState) {
       window.scrollTo({ top: document.body.scrollHeight, behavior: "instant" }),
     );
     const scroll = await page.evaluate(() => scrollY);
-    for (const name of ["Fridge magnet", "bracelet"]) {
+    for (const name of ["Fridge magnet", "Lisa’s Homemade Sourdough Pizza"]) {
       const prop = page.locator('[data-component="' + name + '"]');
       assert.equal(
         await prop.evaluate((e) => getComputedStyle(e).position),
@@ -45,7 +45,7 @@ export async function checkTableProps(browser, url, storageState) {
       const start = await prop.boundingBox();
       const x = start.x + start.width / 2,
         y = start.y + start.height / 2;
-      const dx = name === "bracelet" ? -75 : 75,
+      const dx = name === "Lisa’s Homemade Sourdough Pizza" ? -75 : 75,
         dy = width > 809 ? 120 : -135;
       await touch("touchStart", x, y);
       await touch("touchMove", x + dx / 2, y + dy / 2);
